@@ -1,0 +1,7 @@
+User-agent: ByteSpider
+Disallow: /
+
+User-agent: *
+Disallow:
+
+Sitemap: https://www.acappellaconsultants.com/sitemap.xml

@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Building Pricing - Mumbai</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f0f9f7 0%, #d1eeea 100%);
+            color: #334155;
+            line-height: 1.6;
+            padding: 2rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            max-width: 1300px;
+            width: 100%;
+            position: relative;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #00a792, #008e80);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .header p {
+            font-size: 1.125rem;
+            color: #64748b;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .location-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #00a792, #008e80);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+        
+        .table-container {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            transition: transform 0.3s ease;
+            border: 1px solid #e0f2f1;
+        }
+        
+        .table-container:hover {
+            transform: translateY(-5px);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        thead {
+            background: linear-gradient(135deg, #00a792, #008e80);
+        }
+        
+        th {
+            padding: 1.25rem 1rem;
+            text-align: left;
+            font-weight: 600;
+            color: white;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        th:nth-child(2),
+        th:nth-child(3),
+        th:nth-child(4) {
+            text-align: center;
+        }
+        
+        th:last-child {
+            text-align: left;
+        }
+        
+        tbody tr {
+            border-bottom: 1px solid #e2e8f0;
+            transition: all 0.2s ease;
+        }
+        
+        tbody tr:last-child {
+            border-bottom: none;
+        }
+        
+        tbody tr:hover {
+            background-color: #f0f9f7;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        td {
+            padding: 1.25rem 1rem;
+            font-size: 0.95rem;
+        }
+        
+        td:first-child {
+            font-weight: 600;
+            color: #1e293b;
+        }
+        
+        td:nth-child(2),
+        td:nth-child(3),
+        td:nth-child(4) {
+            text-align: center;
+        }
+        
+        .price {
+            font-weight: 600;
+            color: #00a792;
+            display: block;
+        }
+        
+        .half-day {
+            font-size: 0.85rem;
+            color: #008e80;
+        }
+        
+        .full-day {
+            font-size: 0.9rem;
+            color: #006b60;
+            margin-top: 5px;
+        }
+        
+        .example {
+            color: #64748b;
+            font-style: italic;
+        }
+        
+        .disclaimer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.875rem;
+            font-style: italic;
+            margin-top: 0.5rem;
+        }
+        
+        .Mumbain-decoration {
+            position: absolute;
+            top: -20px;
+            right: 0;
+            font-size: 3rem;
+            opacity: 0.1;
+            transform: rotate(15deg);
+            color: #00a792;
+        }
+        
+        @media (max-width: 900px) {
+            body {
+                padding: 1rem;
+            }
+            
+            .table-container {
+                overflow-x: auto;
+            }
+            
+            table {
+                min-width: 900px;
+            }
+            
+            th, td {
+                padding: 1rem 0.75rem;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .Mumbain-decoration {
+                display: none;
+            }
+            
+            .half-day, .full-day {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Team Building Costing in Mumbai</h1>
+            <p>Explore our range of engaging team building solutions tailored for organizations across Mumbai</p>
+            <div class="location-tag">Pan-Mumbai Services Available</div>
+          
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Type of Activity</th>
+                        <th>20–50 Participants</th>
+                        <th>50–100 Participants</th>
+                        <th>100–200 Participants</th>
+                        <th>Example Activities</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Indoor</td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹80,000 – ₹1,20,000 (Half Day)</span>
+                                <span class="full-day">₹1,20,000 – ₹1,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹1,20,000 – ₹1,90,000 (Half Day)</span>
+                                <span class="full-day">₹1,70,000 – ₹2,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹1,90,000 – ₹3,20,000 (Half Day)</span>
+                                <span class="full-day">₹2,70,000 – ₹4,20,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td class="example">Desi Dumb Charades, Tambola, Office Antakshari</td>
+                    </tr>
+                    <tr>
+                        <td>Outdoor</td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹1,00,000 – ₹1,60,000 (Half Day)</span>
+                                <span class="full-day">₹1,45,000 – ₹2,20,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹1,60,000 – ₹2,70,000 (Half Day)</span>
+                                <span class="full-day">₹2,20,000 – ₹3,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹2,70,000 – ₹4,50,000 (Half Day)</span>
+                                <span class="full-day">₹3,70,000 – ₹5,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td class="example">Kite Flying Challenge, Cricket Premier League, Heritage Walks</td>
+                    </tr>
+                    <tr>
+                        <td>Virtual</td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹70,000 – ₹1,00,000 (Half Day)</span>
+                                <span class="full-day">₹1,00,000 – ₹1,30,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹1,00,000 – ₹1,50,000 (Half Day)</span>
+                                <span class="full-day">₹1,30,000 – ₹1,90,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹1,50,000 – ₹2,30,000 (Half Day)</span>
+                                <span class="full-day">₹1,90,000 – ₹2,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td class="example">Online Antakshari, Virtual Office Olympics, Digital Cook-off</td>
+                    </tr>
+                    <tr>
+                        <td>Adventurous</td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹1,20,000 – ₹2,00,000 (Half Day)</span>
+                                <span class="full-day">₹1,70,000 – ₹2,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹2,00,000 – ₹3,20,000 (Half Day)</span>
+                                <span class="full-day">₹2,70,000 – ₹4,20,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹3,20,000 – ₹5,20,000 (Half Day)</span>
+                                <span class="full-day">₹4,20,000 – ₹6,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td class="example">Rafting in Rishikesh, Trekking in Himalayas, Desert Safari</td>
+                    </tr>
+                    <tr>
+                        <td>Team Building + Offsite</td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹2,00,000 – ₹3,50,000 (Half Day)</span>
+                                <span class="full-day">₹2,70,000 – ₹4,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹3,50,000 – ₹6,50,000 (Half Day)</span>
+                                <span class="full-day">₹4,70,000 – ₹8,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td>
+                            <span class="price">
+                                <span class="half-day">₹6,50,000 – ₹12,00,000 (Half Day)</span>
+                                <span class="full-day">₹8,70,000 – ₹15,70,000 (Full Day)</span>
+                            </span>
+                        </td>
+                        <td class="example">Resort Retreats in Goa, Ayurvedic Wellness Camps, Cultural Immersion</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <p class="disclaimer">*Costs vary depending on customization, location in Mumbai, activity mix, and seasonality.</p>
+    </div>
+</body>
+</html>
