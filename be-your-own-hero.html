@@ -31,6 +31,49 @@
     .n2 .qa-float { position: fixed; z-index: 70; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px -8px rgba(17,28,29,.4); }
     .n2 .qa-wa { right: 20px; bottom: 82px; background: #25d366; color: #fff; font-size: 24px; }
     .n2 .qa-top { right: 20px; bottom: 20px; background: #12292B; color: #F2C48D; border: 0; cursor: pointer; }
+
+    /* ---- mobile responsiveness (be-your-own-hero.html) ---- */
+    @media (max-width: 980px) {
+      .n2 .h1 { font-size: 38px; }
+      .n2 .cta-h2 { font-size: 42px !important; }
+      .n2 .stat-bars { padding: 40px 28px !important; }
+      .n2 .cta-card { padding: 48px 32px !important; }
+      .n2 .jrny-aside { position: static !important; top: auto !important; }
+    }
+
+    @media (max-width: 600px) {
+      .n2 .h1 { font-size: 34px; }
+      .n2 .h2 { font-size: 30px; }
+      .n2 .hero-wrap { min-height: 520px !important; }
+      .n2 .hero-inner { padding: 40px 24px 32px !important; }
+      .n2 .hero-cta { flex-direction: column; align-items: stretch; width: 100%; }
+      .n2 .hero-cta .btn { width: 100%; justify-content: center; white-space: normal; text-align: center; }
+      .n2 .stat-bars { padding: 32px 20px !important; }
+      .n2 .stat-bar { padding: 22px !important; }
+      .n2 .stat-bar span.pp { font-size: 36px !important; }
+      .n2 .agenda-card { padding: 24px !important; }
+      .n2 .res-text { padding: 28px 22px !important; }
+      .n2 .res-h2 { font-size: 28px !important; }
+      .n2 .cta-card { padding: 36px 20px !important; }
+      .n2 .cta-h2 { font-size: 32px !important; }
+      .n2 details.fq p { margin-right: 0 !important; }
+      .n2 .cta-actions a[href^="mailto:"] { overflow-wrap: break-word; word-break: break-word; }
+    }
+
+    @media (max-width: 380px) {
+      .n2 .h1 { font-size: 30px; }
+      .n2 .hero-wrap { min-height: 480px !important; }
+      .n2 .stat-bars { padding: 24px 16px !important; }
+      .n2 .stat-bar { padding: 18px !important; }
+      .n2 .stat-bar span.pp { font-size: 30px !important; }
+      .n2 .agenda-card { padding: 18px !important; }
+      .n2 .cta-card { padding: 28px 16px !important; }
+      .n2 .cta-box { padding: 20px !important; }
+      .n2 .cta-h2 { font-size: 26px !important; }
+      .n2 .btn { white-space: normal; text-align: center; }
+      .n2 .cta-actions { flex-direction: column; align-items: stretch; }
+      .n2 .cta-actions .btn { width: 100%; justify-content: center; }
+    }
   </style>
 </head>
 
@@ -40,16 +83,16 @@
   <main>
     <!-- Hero -->
     <section style="padding:0 0 96px">
-      <div style="position:relative;overflow:hidden;min-height:580px;display:flex;align-items:flex-end;justify-content:center">
+      <div class="hero-wrap" style="position:relative;overflow:hidden;min-height:580px;display:flex;align-items:flex-end;justify-content:center">
         <img class="cv" src="/assets/images/byoh/byoh-banner.webp"
           alt="Be Your Own Hero workshop participants with their handmade keepsakes" style="position:absolute;inset:0;z-index:0">
         <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#0d110e40 0%,#0d110e2e 32%,#0d110ee6 100%)"></div>
         <div style="position:absolute;left:50%;bottom:0;top:15%;width:560px;transform:translateX(-50%);z-index:1;background:radial-gradient(60% 80% at 50% 100%,rgba(13,17,14,.75),transparent 75%)"></div>
-        <div class="dk" style="position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;max-width:560px;padding:48px 32px 44px">
+        <div class="dk hero-inner" style="position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;max-width:560px;padding:48px 32px 44px">
           <div class="e1"><p class="lab">Signature workshop &middot; Women's growth &amp; inclusion</p></div>
           <h1 class="h1 e2" style="color:#FFFFFF">Be Your Own Hero</h1>
           <p class="lead e3" style="max-width:520px">A two-day experiential workshop that helps women build confidence, communicate assertively and take ownership of their careers &mdash; and helps organisations inspire inclusion.</p>
-          <div class="e4" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:4px">
+          <div class="e4 hero-cta" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:4px">
             <a class="btn gd" href="/contact-us.html">Request the programme outline <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
             <a class="btn" href="#journey" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);backdrop-filter:blur(10px);color:#FFFFFF">See the journey <span class="ic" style="background:rgba(255,255,255,.16);color:#FFFFFF"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
           </div>
@@ -151,7 +194,7 @@
       <div class="w" style="display:flex;flex-direction:column;gap:48px">
         <div class="rv" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px"><p class="lab">The agenda</p><h2 class="h2">Two days, from self-discovery to a career plan</h2></div>
         <div class="g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start">
-          <div class="card rv" style="padding:34px">
+          <div class="card rv agenda-card" style="padding:34px">
             <h3 class="h3" style="margin-bottom:18px">Day 1 &middot; Discover and renew</h3>
             <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 0;border-top:1px solid rgba(17,28,29,.08)"><div style="display:flex;flex-direction:column;gap:4px"><span style="font-weight:600;font-size:16px;color:#111C1D">Inspire Inclusion puzzle</span><span class="tx" style="font-size:14px">Each participant adds a named puzzle piece to a shared picture, then the group discusses how women can shape a more inclusive culture.</span></div><span class="chip">Icebreaker</span></div>
             <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 0;border-top:1px solid rgba(17,28,29,.08)"><div style="display:flex;flex-direction:column;gap:4px"><span style="font-weight:600;font-size:16px;color:#111C1D">Unconscious bias</span><span class="tx" style="font-size:14px">A short film and conversation about the biases that shape everyday work.</span></div><span class="chip">Video + discussion</span></div>
@@ -159,7 +202,7 @@
             <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 0;border-top:1px solid rgba(17,28,29,.08)"><div style="display:flex;flex-direction:column;gap:4px"><span style="font-weight:600;font-size:16px;color:#111C1D">Barriers to ambition</span><span class="tx" style="font-size:14px">Surfacing the real challenges that stand in the way.</span></div><span class="chip">Whiteboarding</span></div>
             <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 0;border-top:1px solid rgba(17,28,29,.08)"><div style="display:flex;flex-direction:column;gap:4px"><span style="font-weight:600;font-size:16px;color:#111C1D">Seven dimensions of self-renewal</span><span class="tx" style="font-size:14px">The day's core journey, with an energiser after lunch.</span></div><span class="chip">Team activities</span></div>
           </div>
-          <div class="dk card rv" style="padding:34px;background:#12292B;border-color:#12292B">
+          <div class="dk card rv agenda-card" style="padding:34px;background:#12292B;border-color:#12292B">
             <h3 class="h3" style="margin-bottom:18px;color:#FFFFFF">Day 2 &middot; Own your career</h3>
             <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)"><div style="display:flex;flex-direction:column;gap:4px"><span style="font-weight:600;font-size:16px;color:#FFFFFF">Yoga recap</span><span class="tx" style="font-size:14px">Seven asanas, one per dimension &mdash; recalling Day 1 and connecting body and mind.</span></div><span class="chip" style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.25)">40 min</span></div>
             <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)"><div style="display:flex;flex-direction:column;gap:4px"><span style="font-weight:600;font-size:16px;color:#FFFFFF">Own your career: 5 steps</span><span class="tx" style="font-size:14px">The most qualified, equipped and motivated person to manage your career is you.</span></div><span class="chip" style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.25)">Live model + poster</span></div>
@@ -191,7 +234,7 @@
     <!-- Six-month journey -->
     <section class="sec">
       <div class="w g2" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start">
-        <div class="rv" style="display:flex;flex-direction:column;gap:22px;position:sticky;top:120px">
+        <div class="rv jrny-aside" style="display:flex;flex-direction:column;gap:22px;position:sticky;top:120px">
           <p class="lab">Go further</p><h2 class="h2">A six-month journey to an inclusive workplace</h2>
           <p class="lead">Women thrive when the people around them change too. For lasting impact, Be Your Own Hero can anchor a wider programme that involves leaders, managers and male colleagues.</p>
           <div><a class="btn sm" href="/contact-us.html">Request a proposal <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a></div>
@@ -213,9 +256,9 @@
             <img class="cv" src="/assets/images/byoh/web/facilitator-03.jpg" alt="Namrita Negi recognised at the Global Happiness Forum, Jaipur" style="position:absolute;inset:0">
             <span class="chip" style="position:absolute;left:16px;top:16px;z-index:2">International Women's Day 2025</span>
           </div>
-          <div style="padding:40px 36px;display:flex;flex-direction:column;gap:20px">
+          <div class="res-text" style="padding:40px 36px;display:flex;flex-direction:column;gap:20px">
             <p class="lab">Results from our Women's Day work</p>
-            <h2 class="h2" style="color:#FFFFFF;font-size:40px">92% of participants felt more empowered and motivated</h2>
+            <h2 class="h2 res-h2" style="color:#FFFFFF;font-size:40px">92% of participants felt more empowered and motivated</h2>
             <p class="tx">After a full-day International Women's Day 2025 workshop for Spaceworld.</p>
             <div style="margin-top:8px">
               <div class="ck" style="color:#FFFFFF;border-color:rgba(255,255,255,.12)"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex:none"><circle cx="10" cy="10" r="10" fill="#F2C48D"></circle><path d="M6 10.3l2.6 2.6L14 7.6" fill="none" stroke="#12292B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>Full-day IWD 2025 workshop</div>
@@ -266,19 +309,19 @@
     <!-- CTA -->
     <section style="padding:0 0 96px">
       <div class="w">
-        <div class="dk rv g2" style="border-radius:28px;padding:72px 64px;background:radial-gradient(60% 80% at 100% 0%,rgba(95,138,110,.45),transparent 65%),#12292B;color:#FFFFFF;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center">
+        <div class="dk rv g2 cta-card" style="border-radius:28px;padding:72px 64px;background:radial-gradient(60% 80% at 100% 0%,rgba(95,138,110,.45),transparent 65%),#12292B;color:#FFFFFF;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center">
           <div style="display:flex;flex-direction:column;gap:24px">
             <p class="lab">Let's talk</p>
-            <h2 class="h2" style="color:#FFFFFF;font-size:60px">Help your women leaders be their own heroes.</h2>
+            <h2 class="h2 cta-h2" style="color:#FFFFFF;font-size:60px">Help your women leaders be their own heroes.</h2>
             <p class="lead" style="max-width:520px">Share your brief and we'll reply within one business day with a tailored proposal.</p>
           </div>
-          <div style="border-radius:20px;background:rgba(10,26,27,.55);padding:28px;display:flex;flex-direction:column;gap:18px">
+          <div class="cta-box" style="border-radius:20px;background:rgba(10,26,27,.55);padding:28px;display:flex;flex-direction:column;gap:18px">
             <div style="display:flex;align-items:center;gap:14px">
               <img src="/assets/images/home2/sonali-garden-1.jpg" alt="Sonali Dutta" style="width:52px;height:52px;border-radius:50%;object-fit:cover">
               <div><p style="margin:0;font-weight:600;font-size:16px">Sonali Dutta</p><p style="margin:0;font-size:13px;color:#B4C8C6">Founder, Acappella Consultants</p></div>
             </div>
             <p style="margin:0;font-size:15px;line-height:1.6;color:#D5E3E0">Share your brief and we'll reply within one business day with a tailored proposal.</p>
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <div class="cta-actions" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
               <a class="btn sm gd" href="/contact-us.html">Request a proposal <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
               <a href="mailto:solutions@we-acappellaz.com" style="font-size:13px;color:#C9D6D4;text-decoration:none">solutions@we-acappellaz.com</a>
             </div>

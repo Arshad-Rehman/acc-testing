@@ -29,6 +29,29 @@
     .n2 .qa-float { position: fixed; z-index: 70; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px -8px rgba(17,28,29,.4); }
     .n2 .qa-wa { right: 20px; bottom: 82px; background: #25d366; color: #fff; font-size: 24px; }
     .n2 .qa-top { right: 20px; bottom: 20px; background: #12292B; color: #F2C48D; border: 0; cursor: pointer; }
+    @media (max-width: 980px) {
+      .n2 .sticky-col { position: static !important; top: auto !important; }
+      .n2 .wd-h2 { font-size: 32px !important; }
+      .n2 .cta-h2 { font-size: 42px !important; }
+      .n2 .cta-box { padding: 48px 36px !important; }
+    }
+    @media (max-width: 600px) {
+      .n2 .prog-grid { grid-template-columns: 1fr !important; }
+      .n2 .hero-cta { flex-direction: column !important; align-items: stretch !important; width: 100%; }
+      .n2 .hero-cta .btn { width: 100%; justify-content: center; }
+      .n2 .stat-bars { flex-direction: column !important; }
+      .n2 .stat-bars .stat-bar { min-width: 0 !important; }
+      .n2 .h1 { font-size: 34px !important; overflow-wrap: break-word; }
+      .n2 .wd-h2 { font-size: 26px !important; overflow-wrap: break-word; }
+      .n2 .cta-box { padding: 32px 24px !important; }
+      .n2 .cta-h2 { font-size: 30px !important; overflow-wrap: break-word; }
+    }
+    @media (max-width: 380px) {
+      .n2 .h1 { font-size: 28px !important; }
+      .n2 .wd-h2 { font-size: 23px !important; }
+      .n2 .cta-h2 { font-size: 24px !important; }
+      .n2 .cta-box { padding: 24px 18px !important; }
+    }
   </style>
 </head>
 
@@ -43,7 +66,7 @@
           <div class="e1"><p class="lab">Corporate Training</p></div>
           <h1 class="h1 e2">Training people remember &mdash; and use the next morning.</h1>
           <p class="lead e3" style="max-width:520px">Practical, interactive programmes designed around the challenges your teams face today. From a two-hour session to a multi-week journey, in person or virtual.</p>
-          <div class="e4" style="display:flex;flex-wrap:wrap;gap:12px">
+          <div class="e4 hero-cta" style="display:flex;flex-wrap:wrap;gap:12px">
             <a class="btn" href="/contact-us.html">Request a proposal <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
             <a class="btn lt" href="/our-work.html">See our work <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
           </div>
@@ -79,7 +102,7 @@
           <div style="display:flex;flex-direction:column;gap:20px"><p class="lab">Programmes</p><h2 class="h2">Twelve programmes, each tailored to your team</h2></div>
           <div style="display:flex;flex-direction:column;gap:18px;align-items:flex-start;max-width:420px"><p class="lead">Pick one programme or combine several into a journey for your people.</p></div>
         </div>
-        <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(336px,1fr));gap:14px">
+        <div class="rv prog-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(336px,1fr));gap:14px">
           <div class="card hz" style="padding:26px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .4s"><span class="sm" style="font-weight:600;color:#8A4A12">01</span><h3 class="h3" style="font-size:21px">Soft Skills &amp; Behavioural</h3><p class="tx" style="font-size:14.5px">Communication, collaboration and leadership &mdash; handling conflict, stress and everyday workplace challenges.</p></div>
           <div class="card hz" style="padding:26px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .4s"><span class="sm" style="font-weight:600;color:#8A4A12">02</span><h3 class="h3" style="font-size:21px">Communication</h3><p class="tx" style="font-size:14.5px">Express ideas with clarity, confidence and impact, and stay professional in difficult moments.</p></div>
           <div class="card hz" style="padding:26px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .4s"><span class="sm" style="font-weight:600;color:#8A4A12">03</span><h3 class="h3" style="font-size:21px">Presentation Skills</h3><p class="tx" style="font-size:14.5px">Structure, storytelling and delivery that hold an audience's attention.</p></div>
@@ -99,7 +122,7 @@
     <!-- How we teach -->
     <section class="sec">
       <div class="w g2" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start">
-        <div class="rv" style="display:flex;flex-direction:column;gap:22px;position:sticky;top:120px">
+        <div class="rv sticky-col" style="display:flex;flex-direction:column;gap:22px;position:sticky;top:120px">
           <p class="lab">How we teach</p><h2 class="h2">Learning by doing, not by slides</h2>
           <p class="lead">Every session is built around practice, so skills transfer straight to work.</p>
           <div><a class="btn sm" href="/contact-us.html">Request a proposal <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a></div>
@@ -121,7 +144,7 @@
         </div>
         <div class="card rv" style="padding:44px;display:flex;flex-direction:column;gap:22px">
           <p class="lab">Who delivers it</p>
-          <h2 class="h2" style="font-size:42px">Facilitators with a decade or more inside real organisations</h2>
+          <h2 class="h2 wd-h2" style="font-size:42px">Facilitators with a decade or more inside real organisations</h2>
           <p class="lead">Our trainers have worked with and for companies including L&amp;T, Tech Mahindra, GreyOrange and Swarovski.</p>
           <div style="margin-top:auto;display:flex;gap:8px;flex-wrap:wrap"><span class="chip">L&amp;T</span><span class="chip">Tech Mahindra</span><span class="chip">GreyOrange</span><span class="chip">Swarovski</span></div>
         </div>
@@ -165,10 +188,10 @@
     <!-- CTA -->
     <section style="padding:0 0 96px">
       <div class="w">
-        <div class="dk rv g2" style="border-radius:28px;padding:72px 64px;background:radial-gradient(60% 80% at 100% 0%,rgba(95,138,110,.45),transparent 65%),#12292B;color:#FFFFFF;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center">
+        <div class="dk rv g2 cta-box" style="border-radius:28px;padding:72px 64px;background:radial-gradient(60% 80% at 100% 0%,rgba(95,138,110,.45),transparent 65%),#12292B;color:#FFFFFF;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center">
           <div style="display:flex;flex-direction:column;gap:24px">
             <p class="lab">Let's talk</p>
-            <h2 class="h2" style="color:#FFFFFF;font-size:60px">Upskill your workforce.</h2>
+            <h2 class="h2 cta-h2" style="color:#FFFFFF;font-size:60px">Upskill your workforce.</h2>
             <p class="lead" style="max-width:520px">Share your brief and we'll reply within one business day with a tailored proposal.</p>
           </div>
           <div style="border-radius:20px;background:rgba(10,26,27,.55);padding:28px;display:flex;flex-direction:column;gap:18px">

@@ -10,7 +10,7 @@ var AC_HEADER_HTML = `<div class="ac-pill-wrap" data-pn>
           <path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5"></path>
         </svg></button>
       <a class="ac-pill-link" href="/our-work.html">Our Work</a>
-      <a class="ac-pill-link" href="/resources.html">Resources</a>
+      <a class="ac-pill-link" href="/resources.html">Podcast</a>
       <a class="ac-pill-link" href="/about-us.html">About</a>
       <a class="ac-pill-link" href="/#faq">FAQ</a>
     </nav>
@@ -113,6 +113,16 @@ var AC_HEADER_HTML = `<div class="ac-pill-wrap" data-pn>
             </svg></span><span class="ac-pill-mega-item-body"><span class="ac-pill-mega-item-title">HR for
               Startups</span><span class="ac-pill-mega-item-desc">An HR team from day one, without the
               headcount.</span></span></a>
+        <a class="ac-pill-mega-item" href="/happiness-at-work.html"><span class="ac-pill-mega-item-ic"><svg
+              width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+              <path d="M8.5 13.5c1 1.4 2.3 2.1 3.5 2.1s2.5-.7 3.5-2.1" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round"></path>
+              <circle cx="9.3" cy="10" r="1" fill="currentColor"></circle>
+              <circle cx="14.7" cy="10" r="1" fill="currentColor"></circle>
+            </svg></span><span class="ac-pill-mega-item-body"><span class="ac-pill-mega-item-title">Happiness at
+              Work</span><span class="ac-pill-mega-item-desc">The science of flourishing, wellbeing and joy at
+              work.</span></span></a>
       </div>
       <div class="ac-pill-mega-cta-card">
         <span class="ac-pill-mega-cta-title">Change succeeds when people are part of it.</span>
@@ -127,17 +137,23 @@ var AC_HEADER_HTML = `<div class="ac-pill-wrap" data-pn>
     </div>
 
     <div class="ac-pill-mobile" data-pn-mobile>
-      <a href="/leading-corporate-training-company.html">Corporate Training</a>
-      <a href="/learning-and-capability-development-company.html">Learning &amp; Capability Development</a>
-      <a href="/best-leadership-development-consulting-firm.html">Leadership Development</a>
-      <a href="/best-team-building-company.html">Team Building &amp; Offsites</a>
-      <a href="/employee-engagement-and-culture-company.html">Employee Engagement &amp; Culture</a>
-      <a href="/be-your-own-hero.html">Be Your Own Hero</a>
-      <a href="/#consulting">Organisation Development &amp; Change Management</a>
-      <a href="/hr-advisory-for-startups-and-msmes.html">HR Advisory for Startups</a>
-      <a href="/happiness-at-work.html">Happiness at Work</a>
+      <button type="button" class="ac-pill-mobile-trigger" data-pn-mobile-trigger="services" aria-expanded="false">Services
+        <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
+          <path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+        </svg></button>
+      <div class="ac-pill-mobile-sub" data-pn-mobile-sub="services">
+        <a href="/leading-corporate-training-company.html">Corporate Training</a>
+        <a href="/learning-and-capability-development-company.html">Learning &amp; Capability Development</a>
+        <a href="/best-leadership-development-consulting-firm.html">Leadership Development</a>
+        <a href="/best-team-building-company.html">Team Building &amp; Offsites</a>
+        <a href="/employee-engagement-and-culture-company.html">Employee Engagement &amp; Culture</a>
+        <a href="/be-your-own-hero.html">Be Your Own Hero</a>
+        <a href="/#consulting">Organisation Development &amp; Change Management</a>
+        <a href="/hr-advisory-for-startups-and-msmes.html">HR Advisory for Startups</a>
+        <a href="/happiness-at-work.html">Happiness at Work</a>
+      </div>
       <a href="/our-work.html">Our Work</a>
-      <a href="/resources.html">Resources</a>
+      <a href="/resources.html">Podcast</a>
       <a href="/about-us.html">About</a>
       <a href="/#faq">FAQ</a>
       <a href="/contact-us.html" class="ac-pill-cta-solid">Request a proposal</a>
@@ -202,6 +218,18 @@ var AC_HEADER_HTML = `<div class="ac-pill-wrap" data-pn>
         mobBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
     }
+
+    var mobTriggers = Array.prototype.slice.call(root.querySelectorAll('[data-pn-mobile-trigger]'));
+    mobTriggers.forEach(function (t) {
+      t.addEventListener('click', function () {
+        var key = t.getAttribute('data-pn-mobile-trigger');
+        var sub = root.querySelector('[data-pn-mobile-sub="' + key + '"]');
+        if (!sub) return;
+        var isOpen = sub.classList.toggle('is-open');
+        t.classList.toggle('is-on', isOpen);
+        t.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    });
 
     var current = window.location.pathname.replace(/\/index\.html$/, '/');
     Array.prototype.forEach.call(root.querySelectorAll('a'), function (a) {

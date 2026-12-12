@@ -942,6 +942,38 @@ body.ac-root {
   background: var(--ac-ink-dark) !important;
 }
 
+.ac-pill-mobile-trigger {
+  justify-content: space-between !important;
+}
+
+.ac-pill-mobile-trigger svg {
+  flex: none;
+  transition: transform .3s;
+}
+
+.ac-pill-mobile-trigger.is-on svg {
+  transform: rotate(180deg);
+}
+
+.ac-pill-mobile-sub {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .35s ease;
+}
+
+.ac-pill-mobile-sub.is-open {
+  max-height: 600px;
+}
+
+.ac-pill-mobile-sub a {
+  padding-left: 30px;
+  font-size: 14px;
+  color: var(--ac-muted) !important;
+}
+
 /* ===================== Footer (matches home-v3 footer) ===================== */
 .ac-footer {
   background: var(--ac-bg);

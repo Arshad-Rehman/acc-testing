@@ -91,7 +91,28 @@
       .ourwork .sec { padding: 72px 0; }
       .ourwork .w { padding: 0 20px; }
       .ourwork .bt { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
-      .ourwork .bt .big { grid-column: span 2 !important; grid-row: span 1 !important; }
+      .ourwork .bt .big { grid-column: span 2 !important; grid-row: span 1 !important; aspect-ratio: 16/9 !important; }
+      .ourwork main > section:first-child { padding: 132px 0 64px !important; }
+      .ourwork .e5 { max-width: 480px !important; height: 480px !important; margin: 0 auto !important; }
+    }
+    @media (max-width: 600px) {
+      .ourwork main > section:first-child { padding: 104px 0 48px !important; }
+      .ourwork .hero-h1 { font-size: 36px !important; letter-spacing: -.03em !important; }
+      .ourwork .e5 { max-width: 380px !important; height: 400px !important; }
+      .ourwork .mqt span { font-size: 20px !important; padding: 0 24px !important; }
+      .ourwork #cases .lift > span.pp { font-size: 52px !important; }
+      .ourwork main > section:last-child .col2 > div { padding: 32px !important; }
+      .ourwork main > section:last-child .col2 p.pp { font-size: 26px !important; }
+      .ourwork main > section:last-child .col2 h2.pp { font-size: 26px !important; }
+    }
+    @media (max-width: 380px) {
+      .ourwork main > section:first-child { padding: 96px 0 40px !important; }
+      .ourwork .hero-h1 { font-size: 30px !important; }
+      .ourwork .e5 { max-width: 300px !important; height: 320px !important; }
+      .ourwork #cases .lift > span.pp { font-size: 44px !important; }
+      .ourwork main > section:last-child .col2 > div { padding: 24px !important; }
+      .ourwork main > section:last-child .col2 p.pp { font-size: 22px !important; }
+      .ourwork main > section:last-child .col2 h2.pp { font-size: 22px !important; }
     }
     .ourwork .stat-bar { transform-origin: bottom; transform: scaleY(0); opacity: 0; transition: transform .8s cubic-bezier(.16,1,.3,1), opacity .5s ease-out; }
     .ourwork .stat-bar > * { transition: opacity .4s ease-out .3s; opacity: 0; }

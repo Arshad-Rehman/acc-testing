@@ -36,6 +36,7 @@
     .resources .pp { font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -.025em; }
     .resources .w { max-width: 1240px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; }
     .resources .sec { padding: 104px 0; }
+    .resources .hero-sec { padding: 176px 0 72px; }
     .resources .tag { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px; border-radius: 999px; background: #E4EEEA; color: #12292B; font-size: 13px; font-weight: 600; }
     .resources .tag::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #C8792B; }
     .resources .h2 { font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; font-size: 48px; line-height: 1.08; letter-spacing: -.035em; margin: 0; color: #12292B; }
@@ -95,7 +96,26 @@
       .resources .hero-h1 { font-size: 46px !important; }
       .resources .h2 { font-size: 34px; }
       .resources .sec { padding: 72px 0; }
+      .resources .hero-sec { padding: 140px 0 56px; }
       .resources .w { padding: 0 20px; }
+    }
+    @media (max-width: 600px) {
+      .resources .hero-sec { padding: 108px 0 44px; }
+      .resources .hero-h1 { font-size: 34px !important; letter-spacing: -.03em !important; max-width: 15ch !important; }
+      .resources .hero-lead { font-size: 15.5px !important; max-width: 100% !important; }
+      .resources .tag { height: 28px; padding: 0 12px; font-size: 12px; }
+      .resources .hero-cta { flex-direction: column; align-items: stretch; width: 100%; gap: 10px; }
+      .resources .hero-cta .btn { width: 100%; justify-content: center; height: 48px; }
+      .resources .hero-cta .bd { padding-left: 18px; }
+    }
+    @media (max-width: 760px) {
+      .resources .feat-card { grid-template-columns: 1fr !important; padding: 8px !important; }
+      .resources .feat-v16 { height: auto !important; min-height: 0 !important; aspect-ratio: 16/9 !important; }
+      .resources .feat-body { padding: 24px 16px 20px !important; }
+      .resources .feat-h2 { font-size: 24px !important; }
+    }
+    @media (max-width: 380px) {
+      .resources .hero-h1 { font-size: 28px !important; }
     }
     @media (prefers-reduced-motion: reduce) {
       .resources *, .resources *::before, .resources *::after { animation: none !important; transition: none !important; }
@@ -108,16 +128,16 @@
 
   <main style="display:block;width:100%;overflow-x:clip">
     <!-- Hero -->
-    <section style="position:relative;margin-top:-100px;padding:176px 0 72px;overflow:hidden">
+    <section class="hero-sec" style="position:relative;margin-top:-100px;overflow:hidden">
       <div class="hbg"></div>
       <div class="grid"></div>
       <div class="w" style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
         <span class="tag e1">Resources</span>
         <h1 class="pp hero-h1 e2" style="margin:0;font-size:68px;font-weight:600;line-height:1.04;letter-spacing:-.045em;max-width:16ch">Ideas
           for leaders, <span class="mu">from people who live them.</span></h1>
-        <p class="lead e3" style="max-width:620px">Short videos and conversations on leadership, culture and the
+        <p class="lead hero-lead e3" style="max-width:620px">Short videos and conversations on leadership, culture and the
           future of work — from the Acappella team and our guests.</p>
-        <div class="e4" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px">
+        <div class="e4 hero-cta" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px">
           <a class="btn bd" href="https://www.youtube.com/@acappellaconsultants" target="_blank" rel="nofollow"><span
               style="display:flex;color:#F2C48D"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"></rect>
@@ -140,10 +160,10 @@
     <!-- Featured video -->
     <section style="padding:0 0 96px">
       <div class="w">
-        <div class="card e5" data-yt-featured style="display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;padding:12px;border-radius:32px">
-          <a class="vh" data-yt-id="wN5CGegWIwc" href="https://www.youtube.com/watch?v=wN5CGegWIwc" target="_blank" rel="nofollow"
+        <div class="card e5 feat-card" data-yt-featured style="display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;padding:12px;border-radius:32px">
+          <a class="vh feat-video" data-yt-id="wN5CGegWIwc" href="https://www.youtube.com/watch?v=wN5CGegWIwc" target="_blank" rel="nofollow"
             style="position:relative;display:block;border-radius:22px;overflow:hidden">
-            <span class="v16" style="border-radius:22px;height:100%;min-height:100%">
+            <span class="v16 feat-v16" style="border-radius:22px;height:100%;min-height:100%">
               <img class="full" src="https://i.ytimg.com/vi/wN5CGegWIwc/hqdefault.jpg" alt="">
               <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24">
                   <path d="M8 5.5l11 6.5-11 6.5z" fill="#12292B"></path>
@@ -153,9 +173,9 @@
                 style="width:7px;height:7px;border-radius:50%;background:#D93B3B;box-shadow:0 0 0 4px rgba(217,59,59,.2)"></span>Latest
               video</span>
           </a>
-          <div style="padding:32px 32px 28px;display:flex;flex-direction:column;gap:18px">
+          <div class="feat-body" style="padding:32px 32px 28px;display:flex;flex-direction:column;gap:18px">
             <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Podcast</span></div>
-            <h2 class="pp" style="margin:0;font-size:34px;font-weight:600;line-height:1.12;letter-spacing:-.03em">How
+            <h2 class="pp feat-h2" style="margin:0;font-size:34px;font-weight:600;line-height:1.12;letter-spacing:-.03em;overflow-wrap:break-word">How
               Do You Lead Different People the Right Way?</h2>
             <p class="tx">Are we finally moving beyond one-size-fits-all management? A look at adapting your style to
               each person on the team.</p>

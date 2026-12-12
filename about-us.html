@@ -29,6 +29,24 @@
   <link rel="stylesheet" href="/css/redesign.css?v=20261206e">
   <link rel="stylesheet" href="/css/site2.css?v=1">
   <style>
+    .n2 .client-tile {
+      height: 76px;
+      background: #FFFFFF;
+      border: 1px solid rgba(17, 28, 29, .08);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      box-sizing: border-box;
+    }
+
+    .n2 .client-tile img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
     .n2 .vid-ph {
       cursor: pointer;
       border: 0;
@@ -68,6 +86,127 @@
         min-height: 320px !important;
       }
     }
+
+    @media (max-width: 980px) {
+      .n2 .about-hero-sec {
+        padding: 72px 0 0 !important;
+      }
+
+      .n2 .about-stats-sec {
+        padding: 0 0 72px !important;
+      }
+
+      .n2 .hero-h1 {
+        font-size: 40px !important;
+      }
+
+      .n2 .cta-box {
+        padding: 40px !important;
+      }
+
+      .n2 .cta-h2 {
+        font-size: 30px !important;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .n2 .about-hero-sec {
+        padding: 56px 0 0 !important;
+      }
+
+      .n2 .about-stats-sec {
+        padding: 0 0 48px !important;
+      }
+
+      .n2 .hero-h1 {
+        font-size: 32px !important;
+        letter-spacing: -.03em !important;
+        overflow-wrap: break-word;
+      }
+
+      .n2 .hero-cta {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        width: 100%;
+      }
+
+      .n2 .hero-cta .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .n2 .stat-bar .pp {
+        font-size: 42px !important;
+      }
+
+      .n2 .founder-name {
+        font-size: 32px !important;
+        overflow-wrap: break-word;
+      }
+
+      .n2 .founder-stat-num {
+        font-size: 48px !important;
+      }
+
+      .n2 .founder-bio {
+        flex-direction: column !important;
+      }
+
+      .n2 .founder-bio-img {
+        width: 100% !important;
+        height: 260px !important;
+        object-position: top center !important;
+      }
+
+      .n2 .cta-box {
+        padding: 28px !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        text-align: left !important;
+      }
+
+      .n2 .cta-h2 {
+        font-size: 26px !important;
+      }
+
+      .n2 .cta-card {
+        max-width: 100% !important;
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      .n2 .cta-btns {
+        flex-direction: column !important;
+        align-items: stretch !important;
+      }
+
+      .n2 .cta-btns .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .n2 .hero-h1 {
+        font-size: 26px !important;
+      }
+
+      .n2 .stat-bar .pp {
+        font-size: 34px !important;
+      }
+
+      .n2 .founder-name {
+        font-size: 26px !important;
+      }
+
+      .n2 .founder-stat-num {
+        font-size: 38px !important;
+      }
+
+      .n2 .cta-h2 {
+        font-size: 22px !important;
+      }
+    }
   </style>
 </head>
 
@@ -76,11 +215,11 @@
 
   <main>
     <!-- Hero -->
-    <section style="padding:88px 0 0">
+    <section class="about-hero-sec" style="padding:88px 0 0">
       <div class="w" style="display:flex;flex-wrap:wrap;gap:32px 64px;align-items:flex-end">
         <div class="e1" style="flex:3 1 420px;min-width:0">
           <p class="lab">About Acappella</p>
-          <h1 class="h1 e2" style="margin-top:20px;font-size:58px">Human capital consultants who design
+          <h1 class="h1 e2 hero-h1" style="margin-top:20px;font-size:58px">Human capital consultants who design
             <span style="color:#8A4A12">for people.</span>
           </h1>
         </div>
@@ -88,7 +227,7 @@
           style="flex:2 1 320px;min-width:0;display:flex;flex-direction:column;gap:28px;padding-bottom:8px">
           <p class="lead" style="max-width:420px">We study business challenges, then design interventions that build
             people's capabilities and drive efficiency, productivity and success for organisations across India.</p>
-          <div class="e4" style="display:flex;flex-wrap:wrap;gap:12px">
+          <div class="e4 hero-cta" style="display:flex;flex-wrap:wrap;gap:12px">
             <a class="btn" href="/contact-us.html">Work with us <span class="ic"><svg width="14" height="14"
                   viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2"
@@ -104,7 +243,7 @@
       </div>
     </section>
 
-    <section style="padding:0 0 112px">
+    <section class="about-stats-sec" style="padding:0 0 112px">
       <div class="w">
         <div class="stat-bars" data-stat-bars style="margin-top:16px;display:flex;flex-wrap:wrap;gap:16px">
           <div class="stat-bar"
@@ -178,149 +317,149 @@
     <section class="sec" style="padding-top:0">
       <div class="w" style="display:flex;flex-direction:column;gap:28px">
         <p class="lab" style="align-self:center">Trusted by teams at</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px">
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-21.jpg" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-22.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-23.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-24.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-25.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-26.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-27.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-28.jpg" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-29.jpg" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-30.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-31.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-32.jpg" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-33.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-34.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-35.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-36.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-37.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-38.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-39.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-40.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-41.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-42.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-43.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-44.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-45.jpg" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-46.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-47.jpg" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-48.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
           <div
-            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            class="client-tile">
             <img src="/assets/images/home-page/clients/logo-49.png" alt="Client logo" loading="lazy"
               style="max-width:100%;max-height:100%;object-fit:contain">
           </div>
@@ -366,7 +505,8 @@
             style="grid-column:span 5;grid-row:span 2;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:28px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:20px">
             <span class="chip" style="align-self:flex-start;background:#12292B;color:#F2C48D">Founder</span>
             <div>
-              <h3 class="h3" style="margin:0;font-size:48px;line-height:1;letter-spacing:-.03em">Sonali Dutta</h3>
+              <h3 class="h3 founder-name" style="margin:0;font-size:48px;line-height:1;letter-spacing:-.03em">Sonali
+                Dutta</h3>
               <p class="tx" style="margin:14px 0 0">OD, L&amp;D, facilitation and business transformation, with a
                 career spent leading HR, operations, consultancy and organisation development.</p>
             </div>
@@ -375,7 +515,8 @@
             style="grid-column:span 3;grid-row:span 2;background:#F2C48D;border-radius:28px;padding:32px;display:flex;flex-direction:column;justify-content:space-between">
             <span style="font-size:13px;font-weight:600;color:#6B4A20">Experience</span>
             <div>
-              <div class="pp" style="font-size:72px;line-height:.9;font-weight:600;letter-spacing:-.04em;color:#12292B">
+              <div class="pp founder-stat-num"
+                style="font-size:72px;line-height:.9;font-weight:600;letter-spacing:-.04em;color:#12292B">
                 18+</div>
               <div style="margin-top:10px;font-size:14.5px;color:#2A2A22">Years in HR, operations, consultancy &amp; OD
               </div>
@@ -394,9 +535,9 @@
             <div class="sm">Alumnus &middot; ex-L&amp;T, Swarovski, NTPC</div>
           </div>
 
-          <article
+          <article class="founder-bio"
             style="grid-column:span 6;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:28px;padding:16px;display:flex;gap:22px;align-items:stretch">
-            <img src="/assets/images/about/namrita-negi.jpg" alt="Namrita Negi"
+            <img class="founder-bio-img" src="/assets/images/about/namrita-negi.jpg" alt="Namrita Negi"
               style="flex:none;width:170px;height:210px;border-radius:20px;object-fit:cover;object-position:top">
             <div style="min-width:0;padding:10px 8px 10px 0;display:flex;flex-direction:column;gap:10px">
               <span class="sm"
@@ -408,9 +549,9 @@
                 Faculty, IIM Ranchi.</p>
             </div>
           </article>
-          <article
+          <article class="founder-bio"
             style="grid-column:span 6;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:28px;padding:16px;display:flex;gap:22px;align-items:stretch">
-            <img src="/assets/images/about/samya-dutta.png" alt="Samya Dutta"
+            <img class="founder-bio-img" src="/assets/images/about/samya-dutta.png" alt="Samya Dutta"
               style="flex:none;width:170px;height:210px;border-radius:20px;object-fit:cover;object-position:top">
             <div style="min-width:0;padding:10px 8px 10px 0;display:flex;flex-direction:column;gap:10px">
               <span class="sm"
@@ -727,13 +868,13 @@
     <!-- CTA -->
     <section class="sec">
       <div class="w">
-        <div class="rv"
+        <div class="rv cta-box"
           style="background:#F2C48D;border-radius:32px;padding:56px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:32px">
           <div style="display:flex;flex-direction:column;gap:10px;max-width:460px">
-            <h2 class="h2" style="font-size:38px">Work with our team.</h2>
+            <h2 class="h2 cta-h2" style="font-size:38px">Work with our team.</h2>
             <p class="tx">Share your brief and we'll reply within one business day with a tailored proposal.</p>
           </div>
-          <div class="card"
+          <div class="card cta-card"
             style="background:#FFFFFF;padding:20px;display:flex;flex-direction:column;gap:16px;max-width:320px">
             <div style="display:flex;align-items:center;gap:14px">
               <img src="/assets/images/about/sonali-dutta.png" alt="Sonali Dutta"
@@ -743,7 +884,7 @@
                 <p class="sm">Founder, Acappella Consultants</p>
               </div>
             </div>
-            <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <div class="cta-btns" style="display:flex;flex-wrap:wrap;gap:10px">
               <a class="btn gd sm" href="/contact-us.html">Request a proposal</a>
               <a class="btn lt sm" href="https://wa.me/919873823926" target="_blank" rel="noopener">WhatsApp us</a>
             </div>

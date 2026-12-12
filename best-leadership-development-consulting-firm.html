@@ -31,6 +31,27 @@
   <style>
     .n2 .vid-ph { cursor: pointer; border: 0; width: 100%; text-align: inherit; padding: 0; background: #1C3A3C; }
     .n2 .vid-ph iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 24px; }
+    @media (max-width: 980px) {
+      .n2 .hero-h1 { font-size: 44px !important; }
+      .n2 .sub-h2 { font-size: 30px !important; }
+      .n2 .stat-box { padding: 36px !important; }
+    }
+    @media (max-width: 600px) {
+      .n2 .faq-grid { grid-template-columns: 1fr !important; }
+      .n2 .hero-cta { flex-direction: column !important; align-items: stretch !important; width: 100%; }
+      .n2 .hero-cta .btn { width: 100%; justify-content: center; }
+      .n2 .btn-row { flex-direction: column !important; align-items: stretch !important; width: 100%; }
+      .n2 .btn-row .btn { width: 100%; justify-content: center; }
+      .n2 .hero-h1 { font-size: 32px !important; overflow-wrap: break-word; }
+      .n2 .sub-h2 { font-size: 25px !important; overflow-wrap: break-word; }
+      .n2 .stat-box { padding: 24px !important; }
+      .n2 .stat-figure { font-size: min(22vw,72px) !important; }
+    }
+    @media (max-width: 380px) {
+      .n2 .hero-h1 { font-size: 27px !important; }
+      .n2 .sub-h2 { font-size: 21px !important; }
+      .n2 .stat-box { padding: 18px !important; }
+    }
   </style>
 </head>
 
@@ -41,10 +62,10 @@
     <section style="padding:88px 0 56px">
       <div class="w" style="display:flex;flex-direction:column;gap:22px;max-width:760px">
         <div class="e1"><p class="lab">Leadership Development</p></div>
-        <h1 class="h1 e2" style="font-size:58px">Self-aware, adaptable, strategic leaders &mdash; grown from within.</h1>
+        <h1 class="h1 e2 hero-h1" style="font-size:58px">Self-aware, adaptable, strategic leaders &mdash; grown from within.</h1>
         <p class="lead e3" style="max-width:620px">Leadership journeys tailored to each level, from first-time managers
           to senior teams, combining workshops, coaching and live projects.</p>
-        <div class="e4" style="display:flex;flex-wrap:wrap;gap:12px">
+        <div class="e4 hero-cta" style="display:flex;flex-wrap:wrap;gap:12px">
           <a class="btn" href="/contact-us.html">Request a proposal <span class="ic"><svg width="14" height="14"
                 viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -59,7 +80,7 @@
 
     <section style="padding:0 0 112px">
       <div class="w">
-        <div class="dk rv stat-bars" data-stat-bars
+        <div class="dk rv stat-bars stat-box" data-stat-bars
           style="border-radius:32px;background:#12292B;padding:56px;display:flex;flex-direction:column;gap:20px;position:relative;overflow:hidden">
 
           <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:stretch">
@@ -78,7 +99,7 @@
                 </span>
               </div>
               <div style="position:relative">
-                <div class="pp" style="font-weight:600;font-size:min(14vw,80px);line-height:.95;letter-spacing:-.05em;color:#12292B">70%</div>
+                <div class="pp stat-figure" style="font-weight:600;font-size:min(14vw,80px);line-height:.95;letter-spacing:-.05em;color:#12292B">70%</div>
                 <div style="margin-top:14px;font-size:16px;line-height:1.5;font-weight:500;color:#2A2A22">of the variance in team engagement is driven by the manager (Gallup)</div>
               </div>
             </div>
@@ -127,7 +148,7 @@
           <p class="lab">How a journey works</p>
           <h2 class="h2">From assessment to <span style="color:#7E8B8A">lasting behaviour change</span></h2>
         </div>
-        <div class="rv" style="display:flex;flex-direction:column;gap:14px">
+        <div class="rv stair" style="display:flex;flex-direction:column;gap:14px">
           <div class="stp" style="margin-left:0"><span class="n">1</span><div><h3 class="h3" style="font-size:19px">Assess</h3><p class="tx">Understand each group's challenges with pre-programme assessments.</p></div></div>
           <div class="stp" style="margin-left:24px"><span class="n">2</span><div><h3 class="h3" style="font-size:19px">Design</h3><p class="tx">Tailor content to the management level and business goals.</p></div></div>
           <div class="stp" style="margin-left:48px"><span class="n">3</span><div><h3 class="h3" style="font-size:19px">Learn</h3><p class="tx">Experiential workshops on presence, feedback, conflict and team leadership.</p></div></div>
@@ -138,10 +159,10 @@
     </section>
 
     <section class="sec">
-      <div class="w" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center">
+      <div class="w g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center">
         <div class="rv" style="display:flex;flex-direction:column;gap:18px">
           <p class="lab">Case study &middot; Yara Fertilizers</p>
-          <h2 class="h2" style="font-size:38px">A two-day leadership immersion with mindfulness built in</h2>
+          <h2 class="h2 sub-h2" style="font-size:38px">A two-day leadership immersion with mindfulness built in</h2>
           <p class="lead">Leaders used root-cause analysis and decision frameworks on real business challenges,
             practised influence through role-plays, and built focus through yoga-based mindfulness.</p>
           <div style="display:flex;flex-direction:column">
@@ -164,7 +185,7 @@
     </section>
 
     <section id="faq" class="sec">
-      <div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:48px;align-items:start">
+      <div class="w faq-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:48px;align-items:start">
         <div class="rv" style="display:flex;flex-direction:column;gap:20px">
           <span class="tag" style="align-self:flex-start">FAQ</span>
           <h2 class="h2">Questions, answered.</h2>
@@ -202,8 +223,8 @@
 
     <section class="sec dk" style="background:#12292B">
       <div class="w" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px">
-        <h2 class="h2" style="color:#FFFFFF;font-size:38px">Grow your next generation of leaders.</h2>
-        <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <h2 class="h2 sub-h2" style="color:#FFFFFF;font-size:38px">Grow your next generation of leaders.</h2>
+        <div class="btn-row" style="display:flex;flex-wrap:wrap;gap:12px">
           <a class="btn gd" href="/contact-us.html">Request a proposal <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
           <a class="btn lt" href="https://wa.me/919873823926" target="_blank" rel="noopener">WhatsApp us <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
         </div>

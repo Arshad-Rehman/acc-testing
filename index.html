@@ -187,6 +187,24 @@
             animation-play-state: paused;
         }
 
+        .n2 .logo-tile {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 160px;
+            height: 72px;
+            background: #FFFFFF;
+            border-radius: 12px;
+            padding: 10px 14px;
+            box-sizing: border-box;
+        }
+
+        .n2 .logo-tile img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
         @media (prefers-reduced-motion: reduce) {
             .n2 .mqt {
                 animation: none;
@@ -671,11 +689,68 @@
             .n2 .ldrs-ph {
                 min-height: 300px !important;
             }
+
+            .n2 .rl-row {
+                height: auto !important;
+            }
+
+            .n2 .reel-exp {
+                aspect-ratio: 16/9 !important;
+            }
+
+            .n2 .impact-box {
+                padding: 28px !important;
+            }
+
+            .n2 .impact-h2 {
+                font-size: 26px !important;
+            }
+
+            .n2 .cf-card {
+                padding: 24px !important;
+            }
+
+            .n2 .cf-grid {
+                grid-template-columns: 1fr !important;
+            }
+
+            .n2 .hero-wrap {
+                min-height: 128vh !important;
+            }
+
+            .n2 .about-stmt {
+                font-size: 28px !important;
+                line-height: 1.4 !important;
+            }
+
+            .n2 .about-stmt-ic {
+                width: 72px !important;
+                height: 36px !important;
+            }
+
+            .n2 .about-stmt-ic svg {
+                width: 60% !important;
+                height: auto !important;
+            }
         }
 
         @media (max-width: 480px) {
             .n2 .ldrs-ph {
                 min-height: 240px !important;
+            }
+
+            .n2 .hero-wrap {
+                min-height: 128vh !important;
+            }
+
+            .n2 .about-stmt {
+                font-size: 22px !important;
+                line-height: 1.35 !important;
+            }
+
+            .n2 .about-stmt-ic {
+                width: 56px !important;
+                height: 28px !important;
             }
         }
     </style>
@@ -686,7 +761,7 @@
 
     <main>
         <section style="padding:0">
-            <div
+            <div class="hero-wrap"
                 style="position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center;justify-content:center;margin-top:-84px">
                 <img class="cv" src="/assets/images/home-page/hero-bg.jpeg"
                     alt="Acappella team in conversation on a podcast set" style="position:absolute;inset:0;z-index:0">
@@ -694,347 +769,352 @@
                     style="position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#0d110e59 0%,#0d110e40 45%,#0d110e 100%)">
                 </div>
                 <div
-                    style="position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px;max-width:744px;padding:96px 32px 64px;margin:0 auto">
-                    <div class="e1"
-                        style="display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px)">
-                        <span style="width:6px;height:6px;border-radius:50%;background:#F2C48D;flex:none"></span>
-                        <span
-                            style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#FFFFFF">Learning
-                            &middot; Leadership &middot; OD &middot; HR</span>
-                    </div>
-                    <h1 class="h1 e2" style="color:#FFFFFF">Capable people. Healthier organisations.</h1>
-                    <p class="lead e3" style="color:#D5E3E0">Strategic HR consulting, leadership development and
+                    style="position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;max-width:800px;padding:96px 32px 64px;margin:0 auto">
+                    <p class="pp e1"
+                        style="margin:0;font-size:clamp(14px,1.6vw,18px);font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#F2C48D">
+                        Learning &middot; Leadership &middot; OD HR</p>
+                    <h1 class="pp e2"
+                        style="margin:0;font-weight:700;font-size:clamp(36px,6vw,45px);line-height:1.12;letter-spacing:-.02em;color:#FFFFFF">
+                        Capable people.<br>Healthier organisations</h1>
+                    <p class="e3"
+                        style="margin:0;max-width:590px;font-size:clamp(15px,1.6vw,16px);line-height:1.65;color:#E7EDEC">
+                        Strategic HR consulting, leadership development and
                         transformative team experiences. From established enterprises to scaling startups, we build
                         thriving workplace cultures that drive performance.</p>
-                    <div class="e4" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:4px">
-                        <a class="btn gd" href="/contact-us.html">Request a proposal <span class="ic"><svg width="14"
-                                    height="14" viewBox="0 0 24 24" aria-hidden="true">
+                    <div class="e4" style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:10px">
+                        <a class="btn gd" href="/contact-us.html"
+                            style="height:46px;padding:0 6px 0 20px;font-size:13.5px;font-weight:600">Request a proposal
+                            <span class="ic" style="width:32px;height:32px;background:#FFFFFF;color:#12292B"><svg
+                                    width="12" height="12" viewBox="0 0 24 24" aria-hidden="true">
                                     <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2"
                                         stroke-linecap="round" stroke-linejoin="round"></path>
                                 </svg></span></a>
                         <a class="btn" href="#services"
-                            style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);backdrop-filter:blur(10px);color:#FFFFFF">Explore
-                            services <span class="ic" style="background:rgba(255,255,255,.16);color:#FFFFFF"><svg
-                                    width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2"
+                            style="height:46px;padding:0 6px 0 20px;font-size:13.5px;font-weight:600;background:#4A1A1A;border:1px solid rgba(255,255,255,.12);color:#FFFFFF">Explore
+                            services <span class="ic"
+                                style="width:32px;height:32px;background:#7A2A28;color:#FFFFFF"><svg width="12"
+                                    height="12" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"
                                         stroke-linecap="round" stroke-linejoin="round"></path>
                                 </svg></span></a>
                     </div>
-                    <div class="e4" style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px">
-                        <div
-                            style="padding:13px 20px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);display:flex;align-items:center;gap:12px">
+                    <div class="e4"
+                        style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:28px;margin-top:30px">
+                        <div style="display:flex;align-items:center;gap:14px">
                             <span class="pp"
-                                style="font-size:28px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#FFFFFF">10,000+</span>
-                            <span style="font-size:12.5px;color:#D5E3E0;max-width:120px;text-align:left">sessions
+                                style="font-size:clamp(30px,3.2vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1;color:#F2C48D">10,000+</span>
+                            <span
+                                style="font-size:13.5px;line-height:1.4;color:#FFFFFF;max-width:120px;text-align:left">Sessions
                                 delivered
                                 across India</span>
                         </div>
-                        <div
-                            style="padding:13px 20px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);display:flex;align-items:center;gap:12px">
+                        <span style="width:1px;height:40px;background:rgba(255,255,255,.28)"></span>
+                        <div style="display:flex;align-items:center;gap:14px">
                             <span class="pp"
-                                style="font-size:28px;font-weight:500;letter-spacing:-.04em;line-height:1;color:#F2C48D">92%</span>
-                            <span style="font-size:12.5px;color:#D5E3E0;max-width:140px;text-align:left">felt more
-                                empowered
-                                &middot; Spaceworld IWD</span>
+                                style="font-size:clamp(30px,3.2vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1;color:#F2C48D">92%</span>
+                            <span
+                                style="font-size:13.5px;line-height:1.4;color:#FFFFFF;max-width:140px;text-align:left">Felt
+                                more
+                                empowered Spaceworld IWD</span>
                         </div>
                     </div>
                 </div>
                 <div
                     style="position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px 0 32px;display:flex;flex-direction:column;gap:18px;align-items:center;background:linear-gradient(180deg,transparent,rgba(13,17,14,.4) 60%)">
                     <p
-                        style="margin:0;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)">
+                        style="margin:0;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#B5453A">
                         Trusted
                         by ambitious teams</p>
                     <div class="mq dk" style="width:100%"
                         aria-label="Logos of clients Acappella Consultants has worked with">
                         <div class="mqt" aria-hidden="true">
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-21.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-22.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-23.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-24.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-25.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-26.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-27.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-28.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-29.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-30.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-31.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-32.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-33.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-34.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-35.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-36.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-37.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-38.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-39.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-40.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-41.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-42.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-43.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-44.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-45.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-46.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-47.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-48.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-49.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-21.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-22.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-23.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-24.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-25.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-26.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-27.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-28.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-29.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-30.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-31.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-32.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-33.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-34.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-35.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-36.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-37.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-38.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-39.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-40.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-41.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-42.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-43.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-44.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-45.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-46.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-47.jpg" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-48.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
                             <span class="mqi"><span
-                                    style="display:inline-flex;align-items:center;justify-content:center;width:124px;height:56px;background:#FFFFFF;border-radius:12px;padding:10px 16px;box-sizing:border-box"><img
+                                    class="logo-tile"><img
                                         src="/assets/images/home-page/clients/logo-49.png" alt="Client logo"
                                         loading="lazy"
                                         style="max-width:100%;max-height:100%;object-fit:contain"></span></span>
@@ -1047,11 +1127,11 @@
         <section class="sec" style="padding-top:100px">
             <div class="w rv" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:26px">
                 <p class="lab">About Acappella</p>
-                <p class="pp"
+                <p class="pp about-stmt"
                     style="margin:0;font-size:44px;font-weight:500;line-height:1.6;letter-spacing:-.04em;max-width:1060px;color:#111C1D">
                     We
                     help organisations grow
-                    <span
+                    <span class="about-stmt-ic"
                         style="display:inline-flex;align-items:center;justify-content:center;width:110px;height:50px;border-radius:999px;overflow:hidden;vertical-align:middle;background:#FFFFFF;border:1px solid rgba(17,28,29,.08)">
                         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                             <path class="ic-anim-grow" d="M4 16l5-5 4 4 7-8" stroke="#8A4A12" stroke-width="2.2"
@@ -1059,7 +1139,7 @@
                         </svg>
                     </span>
                     capable people, <span style="color:#7E8B8A">confident leaders</span>
-                    <span
+                    <span class="about-stmt-ic"
                         style="display:inline-flex;align-items:center;justify-content:center;width:110px;height:50px;border-radius:999px;overflow:hidden;vertical-align:middle;background:#FFFFFF;border:1px solid rgba(17,28,29,.08)">
                         <svg width="36" height="18" viewBox="0 0 48 24" fill="none" aria-hidden="true">
                             <circle class="ic-anim-dot ic-anim-dot-1" cx="8" cy="12" r="6" fill="#12292B"></circle>
@@ -1079,7 +1159,7 @@
 
         <section style="padding:0 0 112px">
             <div class="w">
-                <div class="dk rv stat-bars" data-stat-bars
+                <div class="dk rv stat-bars impact-box" data-stat-bars
                     style="border-radius:32px;background:#12292B;padding:56px;display:flex;flex-direction:column;gap:20px;position:relative;overflow:hidden">
 
                     <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:stretch">
@@ -1088,7 +1168,7 @@
                             <span class="lab"
                                 style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(242,196,141,.35);color:#F2C48D;width:fit-content">Impact
                                 in numbers</span>
-                            <h2 class="pp"
+                            <h2 class="pp impact-h2"
                                 style="margin:0;font-weight:500;font-size:38px;line-height:1.18;letter-spacing:-.02em;color:#FFFFFF">
                                 Tailored programmes that build capability and improve performance <span
                                     style="color:#C9D6D4">— in person, virtual or blended, for teams of every
@@ -2334,10 +2414,12 @@
                                 </svg></span></a>
                     </div>
                 </div>
-                <div class="ldrs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:16px">
+                <div class="ldrs"
+                    style="display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:16px">
                     <div class="card hz rv g2"
                         style="padding:8px;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px">
-                        <div class="ldrs-ph" style="border-radius:16px;overflow:hidden;min-height:360px;position:relative">
+                        <div class="ldrs-ph"
+                            style="border-radius:16px;overflow:hidden;min-height:360px;position:relative">
                             <img class="cv" src="/assets/images/about/sonali-dutta.png" alt="Portrait of Sonali Dutta"
                                 style="position:absolute;inset:0">
                         </div>
@@ -2358,7 +2440,8 @@
                     </div>
                     <div class="card hz rv g2"
                         style="padding:8px;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px">
-                        <div class="ldrs-ph" style="border-radius:16px;overflow:hidden;min-height:360px;position:relative">
+                        <div class="ldrs-ph"
+                            style="border-radius:16px;overflow:hidden;min-height:360px;position:relative">
                             <img class="cv" src="/assets/images/about/namrita-negi.jpg" alt="Portrait of Namrita Negi"
                                 style="position:absolute;inset:0">
                         </div>
@@ -2380,7 +2463,8 @@
                     </div>
                     <div class="card hz rv g2"
                         style="padding:8px;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px">
-                        <div class="ldrs-ph" style="border-radius:16px;overflow:hidden;min-height:360px;position:relative">
+                        <div class="ldrs-ph"
+                            style="border-radius:16px;overflow:hidden;min-height:360px;position:relative">
                             <img class="cv" src="/assets/images/about/samya-dutta.png" alt="Portrait of Samya Dutta"
                                 style="position:absolute;inset:0">
                         </div>
@@ -2478,15 +2562,18 @@
                                 Amazon &middot; Accenture</span></div>
                         <div class="row"><span class="k">WhatsApp</span><a class="v" href="https://wa.me/919873823926"
                                 style="text-decoration:none">+91 98738 23926</a></div>
-                        <div class="row" style="border-bottom:1px solid rgba(17,28,29,.1)"><span
-                                class="k">Email</span><a class="v" href="mailto:solutions@we-acappellaz.com"
+                        <div class="row"><span class="k">Email</span><a class="v"
+                                href="mailto:solutions@we-acappellaz.com"
                                 style="text-decoration:none">solutions@we-acappellaz.com</a></div>
+                        <div class="row" style="border-bottom:1px solid rgba(17,28,29,.1)"><span
+                                class="k">Offices</span><span class="v">New Delhi, Hyderabad, Mumbai and
+                                Bangalore</span></div>
                     </div>
                 </div>
                 <div class="rv">
-                    <div class="card" style="padding:40px">
+                    <div class="card cf-card" style="padding:40px">
                         <div data-contact-form>
-                            <form data-contact-real-form
+                            <form data-contact-real-form class="cf-grid"
                                 style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px">
                                 <div
                                     style="grid-column:1 / -1;display:flex;flex-direction:column;gap:6px;margin-bottom:6px">
