@@ -10,7 +10,7 @@ var AC_FOOTER_HTML = `<div class="n2" style="display:contents">
         <div style="display:flex;gap:10px;margin-top:4px">
           <a href="https://www.linkedin.com/company/we-acappellaz/" target="_blank" rel="nofollow" aria-label="LinkedIn" style="width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;color:#EEF1EA"><i class="fab fa-linkedin-in"></i></a>
           <a href="https://www.instagram.com/acappellaconsultants/" target="_blank" rel="nofollow" aria-label="Instagram" style="width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;color:#EEF1EA"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.youtube.com/@acappellaconsultants" target="_blank" rel="nofollow" aria-label="YouTube" style="width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;color:#EEF1EA"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.youtube.com/@sonalidutta_leads" target="_blank" rel="nofollow" aria-label="YouTube" style="width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;color:#EEF1EA"><i class="fab fa-youtube"></i></a>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:14px;font-size:15px">
