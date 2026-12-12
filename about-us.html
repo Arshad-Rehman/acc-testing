@@ -29,8 +29,45 @@
   <link rel="stylesheet" href="/css/redesign.css?v=20261206e">
   <link rel="stylesheet" href="/css/site2.css?v=1">
   <style>
-    .n2 .vid-ph { cursor: pointer; border: 0; width: 100%; text-align: inherit; padding: 0; background: #1C3A3C; }
-    .n2 .vid-ph iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 24px; }
+    .n2 .vid-ph {
+      cursor: pointer;
+      border: 0;
+      width: 100%;
+      text-align: inherit;
+      padding: 0;
+      background: #1C3A3C;
+    }
+
+    .n2 .vid-ph iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      border-radius: 24px;
+    }
+
+    .n2 .founder-bento {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      grid-auto-rows: minmax(150px, auto);
+      gap: 16px;
+    }
+
+    @media (max-width: 860px) {
+      .n2 .founder-bento {
+        grid-template-columns: 1fr;
+      }
+
+      .n2 .founder-bento>* {
+        grid-column: auto !important;
+        grid-row: auto !important;
+      }
+
+      .n2 .founder-bento .founder-photo {
+        min-height: 320px !important;
+      }
+    }
   </style>
 </head>
 
@@ -39,43 +76,225 @@
 
   <main>
     <!-- Hero -->
-    <section style="padding:88px 0 56px">
-      <div class="w" style="display:flex;flex-direction:column;gap:22px;max-width:760px">
-        <div class="e1"><p class="lab">About Acappella</p></div>
-        <h1 class="h1 e2" style="font-size:58px">Human capital consultants who design for people.</h1>
-        <p class="lead e3" style="max-width:640px">We study business challenges, then design interventions that build
-          people's capabilities and drive efficiency, productivity and success for organisations across India.</p>
-        <div class="e4" style="display:flex;flex-wrap:wrap;gap:12px">
-          <a class="btn" href="/contact-us.html">Work with us <span class="ic"><svg width="14" height="14"
-                viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg></span></a>
-          <a class="btn lt" href="#experts">Meet the experts <span class="ic"><svg width="14" height="14"
-                viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg></span></a>
+    <section style="padding:88px 0 0">
+      <div class="w" style="display:flex;flex-wrap:wrap;gap:32px 64px;align-items:flex-end">
+        <div class="e1" style="flex:3 1 420px;min-width:0">
+          <p class="lab">About Acappella</p>
+          <h1 class="h1 e2" style="margin-top:20px;font-size:58px">Human capital consultants who design
+            <span style="color:#8A4A12">for people.</span>
+          </h1>
+        </div>
+        <div class="e2"
+          style="flex:2 1 320px;min-width:0;display:flex;flex-direction:column;gap:28px;padding-bottom:8px">
+          <p class="lead" style="max-width:420px">We study business challenges, then design interventions that build
+            people's capabilities and drive efficiency, productivity and success for organisations across India.</p>
+          <div class="e4" style="display:flex;flex-wrap:wrap;gap:12px">
+            <a class="btn" href="/contact-us.html">Work with us <span class="ic"><svg width="14" height="14"
+                  viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg></span></a>
+            <a class="btn lt" href="#experts">Meet the experts <span class="ic"><svg width="14" height="14"
+                  viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg></span></a>
+          </div>
         </div>
       </div>
     </section>
 
     <section style="padding:0 0 112px">
       <div class="w">
-        <div class="rv hz" style="border-radius:28px;overflow:hidden;aspect-ratio:21/9;position:relative">
-          <img class="cv" src="/assets/images/byoh/web/facilitator-02.jpg" alt="Life at Acappella" style="position:absolute;inset:0">
+        <div class="stat-bars" data-stat-bars style="margin-top:16px;display:flex;flex-wrap:wrap;gap:16px">
+          <div class="stat-bar"
+            style="flex:1 1 260px;min-width:0;box-sizing:border-box;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:32px">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span class="sm" style="font-weight:600">Our experts</span>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111C1D"
+                stroke-width="1.6" stroke-linecap="round">
+                <circle cx="9" cy="8" r="3.5"></circle>
+                <path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"></path>
+                <circle cx="17" cy="9" r="2.5"></circle>
+                <path d="M17 14c2.4 0 4 1.5 4.5 4.5"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="pp"
+                style="display:block;font-weight:600;font-size:60px;line-height:1;letter-spacing:-.045em;color:#111C1D">12</span>
+              <span class="sm" style="display:block;margin-top:8px">Senior experts</span>
+            </div>
+          </div>
+          <div class="stat-bar"
+            style="flex:1.4 1 320px;min-width:0;box-sizing:border-box;background:#12292B;border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:32px">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span class="sm" style="font-weight:600;color:#C9D6D4">Where we work</span>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F2C48D"
+                stroke-width="1.6" stroke-linecap="round">
+                <path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"></path>
+                <circle cx="12" cy="9.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 24px">
+              <div>
+                <span class="pp"
+                  style="display:block;font-weight:600;font-size:60px;line-height:1;letter-spacing:-.045em;color:#FFFFFF">4</span>
+                <span style="display:block;margin-top:8px;font-size:15px;color:#C9D6D4">Cities</span>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;padding-bottom:2px">
+                <span
+                  style="padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);font-size:13px;color:#FFFFFF">New
+                  Delhi</span>
+                <span
+                  style="padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);font-size:13px;color:#FFFFFF">Mumbai</span>
+                <span
+                  style="padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);font-size:13px;color:#FFFFFF">Hyderabad</span>
+                <span
+                  style="padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);font-size:13px;color:#FFFFFF">Chennai</span>
+              </div>
+            </div>
+          </div>
+          <div class="stat-bar"
+            style="flex:1 1 260px;min-width:0;box-sizing:border-box;background:#F2C48D;border-radius:24px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:32px">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span style="font-size:13px;font-weight:600;color:#6B4A20">Track record</span>
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12292B"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7"></path>
+                <path d="M8 7h9v9"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="pp"
+                style="display:block;font-weight:600;font-size:60px;line-height:1;letter-spacing:-.045em;color:#12292B">10,000+</span>
+              <span style="display:block;margin-top:8px;font-size:15px;color:#2A2A22">Sessions delivered</span>
+            </div>
+          </div>
         </div>
-        <div class="g2 stat-bars" data-stat-bars style="margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
-          <div class="card stat-bar" style="padding:24px;display:flex;flex-direction:column;gap:6px">
-            <span class="pp" style="font-size:40px;font-weight:500;letter-spacing:-.045em;line-height:1;color:#111C1D">12</span>
-            <span class="sm">senior experts</span>
-          </div>
-          <div class="card stat-bar" style="padding:24px;display:flex;flex-direction:column;gap:6px">
-            <span class="pp" style="font-size:40px;font-weight:500;letter-spacing:-.045em;line-height:1;color:#111C1D">4</span>
-            <span class="sm">cities &mdash; New Delhi, Mumbai, Hyderabad, Chennai</span>
-          </div>
-          <div class="card stat-bar" style="padding:24px;display:flex;flex-direction:column;gap:6px">
-            <span class="pp" style="font-size:40px;font-weight:500;letter-spacing:-.045em;line-height:1;color:#111C1D">10,000+</span>
-            <span class="sm">sessions delivered</span>
-          </div>
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section class="sec" style="padding-top:0">
+      <div class="w" style="display:flex;flex-direction:column;gap:28px">
+        <p class="lab" style="align-self:center">Trusted by teams at</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px">
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-21.jpg" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-22.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-23.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-24.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-25.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-26.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-27.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-28.jpg" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-29.jpg" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-30.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-31.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-32.jpg" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-33.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-34.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-35.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-36.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-37.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-38.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-39.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-40.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-41.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-42.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-43.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-44.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-45.jpg" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-46.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-47.jpg" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-48.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
+          <div
+            style="height:64px;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;padding:10px 14px;box-sizing:border-box">
+            <img src="/assets/images/home-page/clients/logo-49.png" alt="Client logo" loading="lazy"
+              style="max-width:100%;max-height:100%;object-fit:contain"></div>
         </div>
       </div>
     </section>
@@ -83,47 +302,97 @@
     <!-- Video -->
     <section class="sec" style="padding-top:0">
       <div class="w" style="display:flex;flex-direction:column;gap:32px">
-        <div class="rv" style="display:flex;flex-direction:column;gap:14px;max-width:640px">
-          <p class="lab">See us in action</p>
-          <h2 class="h2">Life at Acappella</h2>
+        <div class="rv g2"
+          style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px">
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <p class="lab">See us in action</p>
+            <h2 class="h2">Life at Acappella</h2>
+          </div>
+          <p class="tx" style="max-width:380px">A look inside our workshops, offsites and programmes.</p>
         </div>
-        <button type="button" class="ph dkp hz vid-ph rv" data-yt-id="dtYyV6iy7Fw"
-          style="aspect-ratio:21/9;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;position:relative">
-          <span style="position:relative;width:76px;height:76px;border-radius:50%;background:#F2C48D;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px rgba(242,196,141,.2)">
-            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M8 5.5l11 6.5-11 6.5z" fill="#12292B"></path>
-            </svg>
-          </span>
-          <span class="pp" style="position:relative;font-size:22px;font-weight:500;color:#FFFFFF">Life at Acappella</span>
-        </button>
+        <div class="hz rv video-background"
+          style="aspect-ratio:21/9;border-radius:32px;overflow:hidden;position:relative;background:#12292B">
+          <iframe
+            src="https://www.youtube.com/embed/dtYyV6iy7Fw?autoplay=1&mute=1&loop=1&playlist=dtYyV6iy7Fw&controls=0&playsinline=1&rel=0"
+            title="Life at Acappella" style="position:absolute;inset:0;width:100%;height:100%;border:0"
+            allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
       </div>
     </section>
 
-    <!-- Founders -->
+    <!-- Founder -->
     <section class="sec" style="padding-top:24px">
-      <div class="w" style="display:flex;flex-direction:column;gap:48px">
+      <div class="w" style="display:flex;flex-direction:column;gap:40px">
         <div class="rv" style="display:flex;flex-direction:column;gap:14px">
           <p class="lab">Leadership</p>
-          <h2 class="h2">Founders</h2>
+          <h2 class="h2">The people behind Acappella</h2>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:16px">
-          <div class="card hz rv" style="padding:8px;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px">
-            <div style="border-radius:16px;overflow:hidden;min-height:300px;position:relative">
-              <img class="cv" src="/assets/images/about/sonali-dutta.png" alt="Portrait of Sonali Dutta" style="position:absolute;inset:0">
+        <div class="rv founder-bento">
+          <div class="founder-photo"
+            style="grid-column:span 4;grid-row:span 3;position:relative;border-radius:28px;overflow:hidden;background:#EFE9DD;min-height:520px">
+            <img src="/assets/images/about/sonali-dutta.png" alt="Portrait of Sonali Dutta"
+              style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top">
+          </div>
+          <div
+            style="grid-column:span 5;grid-row:span 2;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:28px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:20px">
+            <span class="chip" style="align-self:flex-start;background:#12292B;color:#F2C48D">Founder</span>
+            <div>
+              <h3 class="h3" style="margin:0;font-size:48px;line-height:1;letter-spacing:-.03em">Sonali Dutta</h3>
+              <p class="tx" style="margin:14px 0 0">OD, L&amp;D, facilitation and business transformation, with a
+                career spent leading HR, operations, consultancy and organisation development.</p>
             </div>
-            <div style="padding:24px 20px;display:flex;flex-direction:column;gap:14px">
-              <span class="sm" style="font-weight:600;color:#8A4A12">Founder</span>
-              <h3 class="h3">Sonali Dutta</h3>
-              <p class="tx" style="font-size:14.5px">Certified people development expert and IIM Ahmedabad alumna
-                with 15+ years across HR, operations, consulting and organisation development. DISC certified, a
-                Global Master Trainer Facilitator and psychometric assessor.</p>
-              <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:8px">
-                <span class="chip">IIM Ahmedabad</span>
-                <span class="chip">DISC certified</span>
-                <span class="chip">Master Trainer</span>
+          </div>
+          <div
+            style="grid-column:span 3;grid-row:span 2;background:#F2C48D;border-radius:28px;padding:32px;display:flex;flex-direction:column;justify-content:space-between">
+            <span style="font-size:13px;font-weight:600;color:#6B4A20">Experience</span>
+            <div>
+              <div class="pp" style="font-size:72px;line-height:.9;font-weight:600;letter-spacing:-.04em;color:#12292B">
+                18+</div>
+              <div style="margin-top:10px;font-size:14.5px;color:#2A2A22">Years in HR, operations, consultancy &amp; OD
               </div>
             </div>
           </div>
+          <div
+            style="grid-column:span 5;background:#12292B;color:#FFFFFF;border-radius:28px;padding:28px 32px;display:flex;flex-direction:column;justify-content:center;gap:10px;font-size:14.5px">
+            <span
+              style="font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#F2C48D">Certified</span>
+            <span>DISC assessor &middot; Emotional Intelligence practitioner</span>
+            <span>Global Master Trainer Facilitator, US</span>
+          </div>
+          <div
+            style="grid-column:span 3;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:28px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:8px">
+            <div class="pp" style="font-size:30px;font-weight:600;letter-spacing:-.02em;color:#12292B">IIM-A</div>
+            <div class="sm">Alumnus &middot; ex-L&amp;T, Swarovski, NTPC</div>
+          </div>
+
+          <article
+            style="grid-column:span 6;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:28px;padding:16px;display:flex;gap:22px;align-items:stretch">
+            <img src="/assets/images/about/namrita-negi.jpg" alt="Namrita Negi"
+              style="flex:none;width:170px;height:210px;border-radius:20px;object-fit:cover;object-position:top">
+            <div style="min-width:0;padding:10px 8px 10px 0;display:flex;flex-direction:column;gap:10px">
+              <span class="sm"
+                style="font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:11px;color:#8A4A12">Partner
+                &middot; Trainer &amp; Happiness Coach</span>
+              <h3 class="h3" style="margin:0;font-size:26px;letter-spacing:-.02em">Namrita Negi</h3>
+              <p class="tx" style="font-size:14px">18+ years in consulting, ex-Deloitte &amp; EY, 12 years in the US.
+                MA in Happiness Studies; ICF-ACC &amp; Whole Person Certified Coach; Playing Big Facilitator; Guest
+                Faculty, IIM Ranchi.</p>
+            </div>
+          </article>
+          <article
+            style="grid-column:span 6;background:#FFFFFF;border:1px solid rgba(17,28,29,.08);border-radius:28px;padding:16px;display:flex;gap:22px;align-items:stretch">
+            <img src="/assets/images/about/samya-dutta.png" alt="Samya Dutta"
+              style="flex:none;width:170px;height:210px;border-radius:20px;object-fit:cover;object-position:top">
+            <div style="min-width:0;padding:10px 8px 10px 0;display:flex;flex-direction:column;gap:10px">
+              <span class="sm"
+                style="font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:11px;color:#8A4A12">Partner
+                &middot; Business Transformation</span>
+              <h3 class="h3" style="margin:0;font-size:26px;letter-spacing:-.02em">Samya Dutta</h3>
+              <p class="tx" style="font-size:14px">Strategy, marketing &amp; technology leader. Entrepreneur across
+                digital, AI &amp; creative businesses; marketing leadership, growth &amp; GTM strategy; drives
+                measurable business outcomes.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -137,92 +406,145 @@
           <p class="lead">Twelve senior practitioners in New Delhi, Mumbai, Hyderabad and Chennai &mdash; matched to
             each programme by expertise, not availability.</p>
         </div>
-        <div class="rv" role="group" aria-label="Filter experts by focus area" style="display:flex;flex-wrap:wrap;gap:10px">
-          <button type="button" class="fb on" data-ex-filter="all" aria-pressed="true" style="background:#FFFFFF">All</button>
-          <button type="button" class="fb" data-ex-filter="coaching" aria-pressed="false" style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">Coaching</button>
-          <button type="button" class="fb" data-ex-filter="od" aria-pressed="false" style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">OD &amp; Strategy</button>
-          <button type="button" class="fb" data-ex-filter="wellbeing" aria-pressed="false" style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">Wellbeing</button>
-          <button type="button" class="fb" data-ex-filter="growth" aria-pressed="false" style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">Growth &amp; Research</button>
+        <div class="rv" role="group" aria-label="Filter experts by focus area"
+          style="display:flex;flex-wrap:wrap;gap:10px">
+          <button type="button" class="fb on" data-ex-filter="all" aria-pressed="true"
+            style="background:#FFFFFF">All</button>
+          <button type="button" class="fb" data-ex-filter="coaching" aria-pressed="false"
+            style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">Coaching</button>
+          <button type="button" class="fb" data-ex-filter="od" aria-pressed="false"
+            style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">OD &amp; Strategy</button>
+          <button type="button" class="fb" data-ex-filter="wellbeing" aria-pressed="false"
+            style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">Wellbeing</button>
+          <button type="button" class="fb" data-ex-filter="growth" aria-pressed="false"
+            style="background:transparent;color:#FFFFFF;border-color:rgba(255,255,255,.3)">Growth &amp;
+            Research</button>
         </div>
         <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
-          <div data-ex-cat="growth" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/samya-dutta.png" alt="Samya Dutta" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="coaching"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/sanjukta.png" alt="Sanjukta Sahni Mookherjee"
+                style="position:absolute;inset:0"></div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
-              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Samya Dutta</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">Mumbai &middot; Digital &amp; Growth</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">Entrepreneur building digital, AI and creative ventures; marketing and growth strategy leader.</p>
+              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Sanjukta Sahni Mookherjee</h3>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                Mindfulness Coach &middot; EI Expert</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">ICF ACC Coach; 30+ years in IT; 100+ leaders
+                coached.</p>
             </div>
           </div>
-          <div data-ex-cat="coaching" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/sanjukta.png" alt="Sanjukta" style="position:absolute;inset:0"></div>
-            <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
-              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Sanjukta</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">Executive Coach</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">ICF (ACC) executive coach, life coach, mentor and trainer with 30+ years in IT.</p>
-            </div>
-          </div>
-          <div data-ex-cat="wellbeing" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/namrita-negi.png" alt="Namrita Negi" style="position:absolute;inset:0"></div>
-            <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
-              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Namrita Negi</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">Hyderabad &middot; Happiness &amp; Flourishing at Work</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">18+ years in corporate strategy, leadership development and coaching. MA in Happiness Studies; certified whole-person and happiness coach.</p>
-            </div>
-          </div>
-          <div data-ex-cat="coaching" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/amarpreet.png" alt="Amarpreet" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="coaching,od"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/amarpreet.png" alt="Amarpreet" style="position:absolute;inset:0"></div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
               <h3 class="h3" style="font-size:19px;color:#FFFFFF">Amarpreet</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">HR &amp; L&amp;D</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">Gallup Strengths and ICF-certified coach with 18+ years in HR and L&amp;D.</p>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                Business Coach &middot; Gallup Strength Expert</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">18+ years in HR and L&amp;D; 3500+ sales staff
+                trained.</p>
             </div>
           </div>
-          <div data-ex-cat="od" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/arpitha.png" alt="Arpitha" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="od"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/arpitha.png" alt="Arpitha" style="position:absolute;inset:0"></div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
               <h3 class="h3" style="font-size:19px;color:#FFFFFF">Arpitha</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">OD &amp; Leadership</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">20+ years developing organisations, leaders and individuals across software, non-profit and private sectors.</p>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                Business Coach &middot; EQ Expert</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">20+ years in HR; BELBIN accredited, POSH trainer,
+                EQ practitioner.</p>
             </div>
           </div>
-          <div data-ex-cat="od" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/rashid-hashim.png" alt="Rashid Hashim" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="coaching,od"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/rashid-hashim.png" alt="Rashid Haseem" style="position:absolute;inset:0">
+            </div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
-              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Rashid Hashim</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">Chennai &middot; Strategy &amp; Excellence</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">Strategy, execution and operational excellence leader; certified executive and life coach, CII Business Excellence Assessor, Lean Six Sigma Green Belt.</p>
+              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Rashid Haseem</h3>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                Business Coach</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">42+ years of experience in business strategy,
+                operational planning, and execution. Certified Executive and Life Coach, CII Business Excellence
+                Assessor, and Lean Six Sigma Green Belt.</p>
             </div>
           </div>
-          <div data-ex-cat="wellbeing" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/murphy-raphael-john.png" alt="Murphy Raphael John" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="coaching,wellbeing"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/murphy-raphael-john.png" alt="Murphy Raphael John"
+                style="position:absolute;inset:0"></div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
               <h3 class="h3" style="font-size:19px;color:#FFFFFF">Murphy Raphael John</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">New Delhi &middot; Team building &amp; wellness</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">15+ years in social entrepreneurship and youth development; CPD-certified health and wellness coach.</p>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                Team Building Expert</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">15+ years in team building and youth development;
+                wellness coach.</p>
             </div>
           </div>
-          <div data-ex-cat="growth" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/ruchika-handa.png" alt="Ruchika Handa" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="growth"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/ruchika-handa.png" alt="Ruchika Handa" style="position:absolute;inset:0">
+            </div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
               <h3 class="h3" style="font-size:19px;color:#FFFFFF">Ruchika Handa</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">New Delhi &middot; Research</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">PhD candidate at the University of Montreal, specialising in gender innovation.</p>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                DE &amp; I Expert &amp; Lead</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">15+ years in public health and healthcare, with
+                5+ years in DE&amp;I, Leadership Development, and Organisational Development at Acappella
+                Consultants.</p>
             </div>
           </div>
-          <div data-ex-cat="od" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/prashasti-upadhyay.png" alt="Prashasti Upadhyay" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="coaching"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/gitanjali-saksena.png" alt="Gitanjali Saksena" style="position:absolute;inset:0"></div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
-              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Prashasti Upadhyay</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">New Delhi &middot; Talent &amp; OD</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">18+ years across talent acquisition, L&amp;D, OD and compensation. IIM Ahmedabad alumna; certified PPA practitioner.</p>
+              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Gitanjali Saksena</h3>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                Executive Coach &middot; ICF PCC &middot; Gallup Strengths</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">25+ years in strategy, transformation, leadership,
+                and coaching. Expert in human-centred design and high-performing teams; author of a coaching book for
+                first-time managers.</p>
             </div>
           </div>
-          <div data-ex-cat="od" style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/anubhav.png" alt="Anubhav" style="position:absolute;inset:0"></div>
+          <div data-ex-cat="od"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/sharad-k-goel.png" alt="Sharad K. Goel" style="position:absolute;inset:0"></div>
             <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
-              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Anubhav</h3>
-              <p class="sm" style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">Strategy &amp; Projects</p>
-              <p class="tx" style="font-size:13.5px;color:#C9D6D4">11+ years in engineering, project management and strategy in oil and gas.</p>
+              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Sharad K. Goel</h3>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                Management Consultant</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">34+ years in Operations, Business Strategy, and HR
+                across Power, Steel, and Petrochemicals. Former CEO, COO, and senior business leader, specialising in
+                Operational Excellence, Cost Optimisation, and Safe Operations.</p>
+            </div>
+          </div>
+          <div data-ex-cat="growth"
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/ismail-chalil.png" alt="Ismail Chalil" style="position:absolute;inset:0"></div>
+            <div style="padding:20px;display:flex;flex-direction:column;gap:8px">
+              <h3 class="h3" style="font-size:19px;color:#FFFFFF">Ismail Chalil</h3>
+              <p class="sm"
+                style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#F2C48D">
+                AI Tool Expert for Workplace</p>
+              <p class="tx" style="font-size:13.5px;color:#C9D6D4">23+ years in business transformation, operations,
+                and corporate learning. Experienced in leading 250+ professionals and delivering 500+ training
+                programs focused on practical skills and measurable results.</p>
             </div>
           </div>
         </div>
@@ -232,26 +554,39 @@
     <!-- Values -->
     <section class="sec">
       <div class="w" style="display:flex;flex-direction:column;gap:48px">
-        <div class="rv" style="display:flex;flex-direction:column;gap:14px;text-align:center;align-items:center">
+        <div class="rv" style="display:flex;flex-direction:column;gap:14px">
           <p class="lab">Our values</p>
           <h2 class="h2">What we bring into every room</h2>
         </div>
         <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
-          <div class="card" style="padding:28px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center">
-            <h3 class="h3">Agile</h3>
-            <p class="tx">We adapt quickly and creatively to change.</p>
+          <div class="card" style="padding:28px;display:flex;flex-direction:column;gap:56px">
+            <span class="pp" style="font-size:14px;font-weight:600;color:#8A4A12">01</span>
+            <div>
+              <h3 class="h3" style="font-size:26px">Agile</h3>
+              <p class="tx" style="margin-top:10px">We adapt quickly and creatively to change.</p>
+            </div>
           </div>
-          <div class="card" style="padding:28px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center">
-            <h3 class="h3">Ingenious</h3>
-            <p class="tx">We invent ideas and solve problems through thoughtful people development.</p>
+          <div class="card" style="padding:28px;display:flex;flex-direction:column;gap:56px">
+            <span class="pp" style="font-size:14px;font-weight:600;color:#8A4A12">02</span>
+            <div>
+              <h3 class="h3" style="font-size:26px">Ingenious</h3>
+              <p class="tx" style="margin-top:10px">We invent ideas and solve problems through thoughtful people
+                development.</p>
+            </div>
           </div>
-          <div class="card" style="padding:28px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center">
-            <h3 class="h3">Inclusive</h3>
-            <p class="tx">We value diversity, build belonging and welcome collaboration.</p>
+          <div class="card" style="padding:28px;display:flex;flex-direction:column;gap:56px">
+            <span class="pp" style="font-size:14px;font-weight:600;color:#8A4A12">03</span>
+            <div>
+              <h3 class="h3" style="font-size:26px">Inclusive</h3>
+              <p class="tx" style="margin-top:10px">We value diversity, build belonging and welcome collaboration.</p>
+            </div>
           </div>
-          <div class="card" style="padding:28px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center">
-            <h3 class="h3" style="color:#8A4A12">Fulfilling</h3>
-            <p class="tx">We support growth, joy and meaningful impact.</p>
+          <div class="card" style="padding:28px;background:#F2C48D;display:flex;flex-direction:column;gap:56px">
+            <span class="pp" style="font-size:14px;font-weight:600;color:#12292B">04</span>
+            <div>
+              <h3 class="h3" style="font-size:26px;color:#12292B">Fulfilling</h3>
+              <p class="tx" style="margin-top:10px;color:#2A2A22">We support growth, joy and meaningful impact.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -266,63 +601,117 @@
         </div>
         <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/rohit-singh.png" alt="Rohit Singh" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Rohit Singh</h3><p class="sm" style="margin-top:4px">Head, Events</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/rohit-singh.png" alt="Rohit Singh" style="position:absolute;inset:0"></div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Rohit Singh</h3>
+              <p class="sm" style="margin-top:4px">Head, Event Operations</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/gitesh-singh.png" alt="Gitesh Singh" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Gitesh Singh</h3><p class="sm" style="margin-top:4px">Emcee &amp; Team Building</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/gitesh-singh.png" alt="Gitesh Singh" style="position:absolute;inset:0"></div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Ankit Mishra</h3>
+              <p class="sm" style="margin-top:4px">Team Building Aviator</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/akanksha-katoch.png" alt="Akanksha Katoch" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Akanksha Katoch</h3><p class="sm" style="margin-top:4px">Client Success &amp; Operations</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/akanksha-katoch.png" alt="Akanksha Katoch" style="position:absolute;inset:0">
+            </div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Akanksha Katoch</h3>
+              <p class="sm" style="margin-top:4px">Client &amp; Success Operations Architect</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/sunetra.png" alt="Sunetra Dutta Munshi" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Sunetra Dutta Munshi</h3><p class="sm" style="margin-top:4px">Growth &amp; Engagement</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/sunetra.png" alt="Sunetra Dutta Munshi" style="position:absolute;inset:0">
+            </div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Sunetra Dutta Munshi</h3>
+              <p class="sm" style="margin-top:4px">Growth &amp; Engagement Associate</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/ankit-mishra.png" alt="Ankit Mishra" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Ankit Mishra</h3><p class="sm" style="margin-top:4px">Business</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/ankit-mishra.png" alt="Ankit Mishra" style="position:absolute;inset:0"></div>
+            <div style="padding:16px">
+
+              <h3 class="h3" style="font-size:16px">Gitesh Singh</h3>
+              <p class="sm" style="margin-top:4px">Emcee &amp; Team Building Expert</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/tanya-chaudhary.png" alt="Tanya Chaudhary" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Tanya Chaudhary</h3><p class="sm" style="margin-top:4px">Business</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/tanya-chaudhary.png" alt="Tanya Chaudhary" style="position:absolute;inset:0">
+            </div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Tanya Chaudhary</h3>
+              <p class="sm" style="margin-top:4px">Team Building Aviator</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/aryan-singh.png" alt="Aryan Singh" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Aryan Singh</h3><p class="sm" style="margin-top:4px">Team Building</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/aryan-singh.png" alt="Aryan Singh" style="position:absolute;inset:0"></div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Aryan Singh</h3>
+              <p class="sm" style="margin-top:4px">Team Building Aviator</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/bhavya-malhotra.png" alt="Bhavya Malhotra" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Bhavya Malhotra</h3><p class="sm" style="margin-top:4px">Team Building</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/bhavya-malhotra.png" alt="Bhavya Malhotra" style="position:absolute;inset:0">
+            </div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Bhavya Malhotra</h3>
+              <p class="sm" style="margin-top:4px">Team Building Aviator</p>
+            </div>
           </div>
           <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
-            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv" src="/assets/images/about/sameer-saifi.png" alt="Sameer Saifi" style="position:absolute;inset:0"></div>
-            <div style="padding:16px"><h3 class="h3" style="font-size:16px">Sameer Saifi</h3><p class="sm" style="margin-top:4px">Digital Marketing</p></div>
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/ashish-pareek.png" alt="Ashish Pareek" style="position:absolute;inset:0"></div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Ashish Pareek</h3>
+              <p class="sm" style="margin-top:4px">Social Media Team</p>
+            </div>
+          </div>
+          <div class="card" style="border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+            <div style="aspect-ratio:4/5;position:relative;overflow:hidden"><img class="cv"
+                src="/assets/images/about/upasana-pareek.png" alt="Upasana Pareek" style="position:absolute;inset:0"></div>
+            <div style="padding:16px">
+              <h3 class="h3" style="font-size:16px">Upasana Pareek</h3>
+              <p class="sm" style="margin-top:4px">Social Media Team</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section class="sec dk" style="background:#12292B">
-      <div class="w" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:32px">
-        <div style="display:flex;flex-direction:column;gap:10px;max-width:460px">
-          <h2 class="h2" style="color:#FFFFFF;font-size:38px">Work with our team.</h2>
-          <p class="lead">Share your brief and we'll reply within one business day with a tailored proposal.</p>
-        </div>
-        <div class="card" style="background:#FFFFFF;padding:20px;display:flex;flex-direction:column;gap:16px;max-width:320px">
-          <div style="display:flex;align-items:center;gap:14px">
-            <img src="/assets/images/about/sonali-dutta.png" alt="Sonali Dutta" style="width:48px;height:48px;border-radius:50%;object-fit:cover">
-            <div>
-              <p style="margin:0;font-weight:600;font-size:15px">Sonali Dutta</p>
-              <p class="sm">Founder, Acappella Consultants</p>
-            </div>
+    <section class="sec">
+      <div class="w">
+        <div class="rv"
+          style="background:#F2C48D;border-radius:32px;padding:56px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:32px">
+          <div style="display:flex;flex-direction:column;gap:10px;max-width:460px">
+            <h2 class="h2" style="font-size:38px">Work with our team.</h2>
+            <p class="tx">Share your brief and we'll reply within one business day with a tailored proposal.</p>
           </div>
-          <div style="display:flex;flex-wrap:wrap;gap:10px">
-            <a class="btn gd sm" href="/contact-us.html">Request a proposal</a>
-            <a class="btn lt sm" href="https://wa.me/919873823926" target="_blank" rel="noopener">WhatsApp us</a>
+          <div class="card"
+            style="background:#FFFFFF;padding:20px;display:flex;flex-direction:column;gap:16px;max-width:320px">
+            <div style="display:flex;align-items:center;gap:14px">
+              <img src="/assets/images/about/sonali-dutta.png" alt="Sonali Dutta"
+                style="width:48px;height:48px;border-radius:50%;object-fit:cover">
+              <div>
+                <p style="margin:0;font-weight:600;font-size:15px">Sonali Dutta</p>
+                <p class="sm">Founder, Acappella Consultants</p>
+              </div>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px">
+              <a class="btn gd sm" href="/contact-us.html">Request a proposal</a>
+              <a class="btn lt sm" href="https://wa.me/919873823926" target="_blank" rel="noopener">WhatsApp us</a>
+            </div>
           </div>
         </div>
       </div>
@@ -335,21 +724,13 @@
   <a href="https://wa.me/919873823926" aria-label="WhatsApp" class="ac-whatsapp-float" target="_blank" rel="noopener"><i
       class="fab fa-whatsapp"></i></a>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"
+    crossorigin="anonymous"></script>
   <script src="/js/header.js?v=1"></script>
   <script src="/js/footer.js?v=20261206g"></script>
   <script src="/js/stat-reveal.js?v=1"></script>
   <script>
     (function () {
-      /* ---------- Video click-to-play ---------- */
-      var vidBtns = Array.prototype.slice.call(document.querySelectorAll('.vid-ph[data-yt-id]'));
-      vidBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var id = btn.getAttribute('data-yt-id');
-          btn.innerHTML = '<iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0" title="Life at Acappella" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
-        });
-      });
-
       /* ---------- Expert filter ---------- */
       var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-ex-filter]'));
       var experts = Array.prototype.slice.call(document.querySelectorAll('[data-ex-cat]'));
@@ -364,7 +745,8 @@
             b.style.color = on ? '#111C1D' : '#FFFFFF';
           });
           experts.forEach(function (ex) {
-            var show = key === 'all' || ex.getAttribute('data-ex-cat') === key;
+            var cats = ex.getAttribute('data-ex-cat').split(',');
+            var show = key === 'all' || cats.indexOf(key) !== -1;
             ex.style.display = show ? '' : 'none';
           });
         });

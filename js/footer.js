@@ -33,7 +33,7 @@ var AC_FOOTER_HTML = `<div class="n2" style="display:contents">
         <a href="/leading-corporate-training-company.html" style="color:#9FB0AE">Corporate Training</a>
         <a href="/best-leadership-development-consulting-firm.html" style="color:#9FB0AE">Leadership Development</a>
         <a href="/best-team-building-company.html" style="color:#9FB0AE">Team Building &amp; Offsites</a>
-        <a href="/activity/be-your-own-hero.html" style="color:#9FB0AE">Be Your Own Hero</a>
+        <a href="/be-your-own-hero.html" style="color:#9FB0AE">Be Your Own Hero</a>
         <a href="/happiness-at-work.html" style="color:#9FB0AE">Happiness at Work</a>
       </div>
     </div>

@@ -28,101 +28,198 @@
     rel="stylesheet">
   <link rel="stylesheet" href="/css/redesign.css?v=20261206e">
   <link rel="stylesheet" href="/css/site2.css?v=1">
+  <style>
+    .n2 .cm-wrap .cm-track {
+      animation: n2-cm-scroll 30s linear infinite;
+    }
+
+    .n2 .cm-wrap:hover .cm-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes n2-cm-scroll {
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .n2 .cm-wrap .cm-track {
+        animation: none;
+      }
+    }
+  </style>
 </head>
 
 <body class="n2">
   <div id="header-wrapper"></div>
 
   <main>
-    <section class="sec" style="padding-bottom:40px">
-      <div class="w" style="display:flex;flex-direction:column;gap:22px;max-width:760px">
-        <p class="lab">Contact</p>
-        <h1 class="h1" style="font-size:54px">Revolutionize your workplace culture today!</h1>
-        <p class="lead">Want to unlock the hidden talent of your employees? As India's leading organizational
-          development consulting firm, we offer a wide range of training sessions designed to make your workforce
-          more collaborative, creative, and productive.</p>
+    <!-- Hero -->
+    <section class="sec" style="padding-bottom:0">
+      <div class="w" style="display:flex;flex-wrap:wrap;gap:32px 64px;align-items:flex-end">
+        <div style="flex:3 1 560px;min-width:0">
+          <p class="lab">Contact</p>
+          <h1 class="h1" style="margin-top:20px;font-size:62px">Revolutionize your workplace culture
+            <span style="color:#8A4A12">today!</span></h1>
+        </div>
+        <p class="lead" style="flex:2 1 360px;min-width:0;padding-bottom:6px">Want to unlock the hidden talent of
+          your employees? As India's leading organizational development consulting firm, we offer a wide range of
+          training sessions designed to make your workforce more collaborative, creative, and productive.</p>
       </div>
     </section>
 
-    <section class="sec" style="padding-top:0">
-      <div class="w g2" style="display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px;align-items:start">
+    <!-- Form + sidebar -->
+    <section class="sec" style="padding-top:56px">
+      <div class="w" style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch">
 
-        <div class="rv card" style="padding:40px;display:flex;flex-direction:column;gap:6px">
-          <h3 class="h3" style="font-size:26px;margin-bottom:10px">Get in touch</h3>
-          <div class="row" style="border-top:none;padding-top:0"><span class="k">Email</span><a class="v"
-              href="mailto:solutions@we-acappellaz.com" style="text-decoration:none">solutions@we-acappellaz.com</a></div>
-          <div class="row"><span class="k">Phone</span><span class="v">+91 95999 26090 &middot; +91 95899 01838</span></div>
-          <div class="row"><span class="k">WhatsApp</span><a class="v" href="https://wa.me/919873823926"
-              target="_blank" rel="noopener" style="text-decoration:none">+91 98738 23926</a></div>
-          <div class="row"><span class="k">Office</span><span class="v">Subhash Nagar, New Delhi, Delhi
-              110027</span></div>
-          <div class="row"><span class="k">Instagram</span><a class="v" href="https://www.instagram.com/acappellaconsultants/"
-              target="_blank" rel="noopener" style="text-decoration:none">@acappellaconsultants</a></div>
-          <div class="row" style="border-bottom:1px solid rgba(17,28,29,.1)"><span class="k">Our clients</span><span
-              class="v">Asian Paints &middot; DLF &middot; Amazon &middot; Accenture</span></div>
-          <div style="display:flex;align-items:center;gap:14px;margin-top:24px">
-            <img src="/assets/images/home2/sonali-garden-1.jpg" alt="Sonali Dutta"
-              style="width:52px;height:52px;border-radius:50%;object-fit:cover">
-            <div>
-              <p style="margin:0;font-weight:600;font-size:16px">Sonali Dutta</p>
-              <p class="sm">Founder &middot; replies within one business day</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="rv">
-          <div class="card" style="padding:40px">
-            <div data-contact-form>
-              <form data-contact-real-form style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px">
-                <div style="grid-column:1 / -1;display:flex;flex-direction:column;gap:6px;margin-bottom:6px">
-                  <h3 class="h3" style="font-size:30px">Request a proposal</h3>
-                  <p class="tx">Tell us a little about your organisation and what you need help with.</p>
-                </div>
-                <div class="fl"><label for="c-name">Name</label><input id="c-name" name="name" type="text" required
-                    placeholder="Priya Sharma"></div>
-                <div class="fl"><label for="c-email">Email</label><input id="c-email" name="email" type="email"
-                    required placeholder="you@company.com"></div>
-                <div class="fl" style="grid-column:1 / -1"><label for="c-org">Company</label><input id="c-org"
-                    name="org" type="text" placeholder="Company name"></div>
-                <div class="fl" style="grid-column:1 / -1"><label for="c-msg">Tell us about your needs and
-                    requirements</label><textarea id="c-msg" name="msg" rows="5"
-                    placeholder="Team size, location, timeline…"></textarea></div>
-                <button type="submit" class="btn" style="grid-column:1 / -1;justify-content:center;padding:0 22px">Send
-                  message <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg></button>
-              </form>
-              <div class="fd" data-contact-sent style="display:none;flex-direction:column;gap:16px;align-items:flex-start">
-                <span style="width:52px;height:52px;border-radius:50%;background:#F2C48D;display:flex;align-items:center;justify-content:center">
-                  <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex:none">
-                    <circle cx="10" cy="10" r="10" fill="#F2C48D"></circle>
-                    <path d="M6 10.3l2.6 2.6L14 7.6" fill="none" stroke="#12292B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
-                </span>
-                <h3 class="h3" style="font-size:30px">Message received</h3>
-                <p class="tx" data-contact-thanks></p>
-                <button type="button" class="btn lt sm" data-contact-reset style="padding:0 18px">Send another</button>
+        <div class="rv card" style="flex:1.6 1 520px;min-width:0;padding:44px;display:flex;flex-direction:column">
+          <div data-contact-form>
+            <form data-contact-real-form style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px">
+              <div style="grid-column:1 / -1;display:flex;flex-direction:column;gap:6px;margin-bottom:6px">
+                <h2 class="h2" style="font-size:32px">Request a proposal</h2>
+                <p class="tx">We use these details only to reply to your brief.</p>
               </div>
+              <div class="fl"><label for="c-name">Name</label><input id="c-name" name="name" type="text" required
+                  placeholder="Priya Sharma"></div>
+              <div class="fl"><label for="c-email">Email</label><input id="c-email" name="email" type="email"
+                  required placeholder="you@company.com"></div>
+              <div class="fl" style="grid-column:1 / -1"><label for="c-org">Company</label><input id="c-org"
+                  name="org" type="text" placeholder="Company name"></div>
+              <div class="fl" style="grid-column:1 / -1"><label for="c-msg">Tell us about your needs and
+                  requirements</label><textarea id="c-msg" name="msg" rows="6"
+                  placeholder="Team size, location, timeline…"></textarea></div>
+              <button type="submit" class="btn" style="grid-column:1 / -1;justify-content:center;padding:0 22px">Send
+                message <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg></span></button>
+            </form>
+            <div class="fd" data-contact-sent
+              style="display:none;flex-direction:column;gap:16px;align-items:flex-start">
+              <span
+                style="width:52px;height:52px;border-radius:50%;background:#F2C48D;display:flex;align-items:center;justify-content:center">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" style="flex:none">
+                  <circle cx="10" cy="10" r="10" fill="#F2C48D"></circle>
+                  <path d="M6 10.3l2.6 2.6L14 7.6" fill="none" stroke="#12292B" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <h3 class="h3" style="font-size:30px">Message received</h3>
+              <p class="tx" data-contact-thanks></p>
+              <button type="button" class="btn lt sm" data-contact-reset style="padding:0 18px">Send another</button>
             </div>
           </div>
         </div>
 
+        <aside class="rv dk"
+          style="flex:1 1 340px;min-width:0;box-sizing:border-box;background:#12292B;color:#FFFFFF;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:28px">
+
+          <div style="display:flex;flex-direction:column">
+            <span class="lab" style="color:#F2C48D;margin-bottom:8px">Get in touch</span>
+            <a href="mailto:solutions@we-acappellaz.com"
+              style="display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#FFFFFF;text-decoration:none">
+              <span
+                style="flex:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);display:inline-flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2C48D" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="3"></rect>
+                  <path d="M4 7l8 6 8-6"></path>
+                </svg>
+              </span>
+              <span style="min-width:0">
+                <span style="display:block;font-size:12px;color:#8FA6A4">Email</span>
+                <span style="display:block;font-size:15px;font-weight:500">solutions@we-acappellaz.com</span>
+              </span>
+            </a>
+            <div
+              style="display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)">
+              <span
+                style="flex:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);display:inline-flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2C48D" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2">
+                  </path>
+                </svg>
+              </span>
+              <span>
+                <span style="display:block;font-size:12px;color:#8FA6A4">Phone</span>
+                <span style="display:block;font-size:15px;font-weight:500">+91 95999 26090</span>
+                <span style="display:block;font-size:15px;font-weight:500">+91 95899 01838</span>
+              </span>
+            </div>
+            <div
+              style="display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)">
+              <span
+                style="flex:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);display:inline-flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2C48D" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"></path>
+                  <circle cx="12" cy="9.5" r="2.5"></circle>
+                </svg>
+              </span>
+              <span>
+                <span style="display:block;font-size:12px;color:#8FA6A4">Office</span>
+                <span style="display:block;font-size:15px;font-weight:500">Subhash Nagar, New Delhi, Delhi
+                  110027</span>
+              </span>
+            </div>
+            <a href="https://www.instagram.com/acappellaconsultants/" target="_blank" rel="noopener"
+              style="display:flex;align-items:center;gap:14px;padding:16px 0;color:#FFFFFF;text-decoration:none">
+              <span
+                style="flex:none;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.08);display:inline-flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2C48D" stroke-width="1.8"
+                  aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r=".5"></circle>
+                </svg>
+              </span>
+              <span>
+                <span style="display:block;font-size:12px;color:#8FA6A4">Instagram</span>
+                <span style="display:block;font-size:15px;font-weight:500">@acappellaconsultants</span>
+              </span>
+            </a>
+          </div>
+
+          <a href="https://wa.me/919873823926" target="_blank" rel="noopener"
+            style="margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;border-radius:20px;background:#F2C48D;color:#12292B;text-decoration:none">
+            <span>
+              <span style="display:block;font-size:15px;font-weight:600">Chat on WhatsApp</span>
+              <span style="display:block;font-size:14px;margin-top:2px">+91 98738 23926</span>
+            </span>
+            <span
+              style="flex:none;width:40px;height:40px;border-radius:50%;background:#12292B;display:inline-flex;align-items:center;justify-content:center">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F2C48D" stroke-width="2.2"
+                stroke-linecap="round" aria-hidden="true">
+                <path d="M7 17L17 7M8 7h9v9"></path>
+              </svg>
+            </span>
+          </a>
+        </aside>
+
       </div>
     </section>
 
-    <section style="padding:0 0 96px">
-      <div class="w rv" style="display:flex;flex-direction:column;gap:26px;align-items:center">
-        <p class="sm" style="font-weight:500">Trusted by teams at</p>
-        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:22px 48px">
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">Amazon</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">Asian Paints</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">DLF</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">Accenture</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">Casio</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">Coca-Cola Bhutan</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">Yara</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">PPC Beldon</span>
-          <span class="pp" style="font-size:21px;font-weight:500;letter-spacing:-.02em;color:#3A4B4C;white-space:nowrap">Big Bowl</span>
+    <!-- Trusted by -->
+    <section style="padding:96px 0 112px">
+      <div class="w">
+        <div style="display:flex;align-items:center;gap:24px">
+          <span class="lab" style="flex:none">Trusted by teams at</span>
+          <span style="flex:1;height:1px;background:rgba(17,28,29,.12)"></span>
+        </div>
+        <div class="cm-wrap" style="margin-top:32px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)">
+          <div class="pp cm-track"
+            style="display:flex;gap:64px;width:max-content;font-size:28px;font-weight:500;letter-spacing:-.02em;color:#7E8B8A;white-space:nowrap">
+            <span>Amazon</span><span>Asian Paints</span><span>DLF</span><span>Accenture</span><span>Casio</span><span>Coca-Cola
+              Bhutan</span><span>Yara</span><span>PPC Beldon</span><span>Big Bowl</span>
+            <span aria-hidden="true">Amazon</span><span aria-hidden="true">Asian Paints</span><span
+              aria-hidden="true">DLF</span><span aria-hidden="true">Accenture</span><span
+              aria-hidden="true">Casio</span><span aria-hidden="true">Coca-Cola Bhutan</span><span
+              aria-hidden="true">Yara</span><span aria-hidden="true">PPC Beldon</span><span
+              aria-hidden="true">Big Bowl</span>
+          </div>
         </div>
       </div>
     </section>
