@@ -86,6 +86,43 @@
       .n2 .cta-h2 { font-size: 24px !important; }
       .n2 .cta-box { padding: 24px 18px !important; }
     }
+
+    /* Hero illustration (LcHero) */
+    .n2 .lch-fall { animation: lch-fall 2.4s ease-in infinite both; }
+    .n2 .lch-shield { transform-box: fill-box; transform-origin: center; animation: lch-hit 2.4s ease-in-out infinite; }
+    .n2 .lch-block { animation: lch-stack 8s cubic-bezier(.3,1.4,.5,1) infinite both; }
+    .n2 .lch-steady { animation: lch-steady 3s ease-in-out infinite; }
+    @keyframes lch-fall { 0%{transform:translateY(-80px);opacity:0} 20%{opacity:1} 70%{transform:translateY(130px);opacity:1} 80%,100%{transform:translateY(130px);opacity:0} }
+    @keyframes lch-hit { 0%,65%,100%{transform:scale(1)} 72%{transform:scale(1.06)} }
+    @keyframes lch-stack { 0%{transform:translateY(-300px);opacity:0} 10%,88%{transform:none;opacity:1} 96%,100%{opacity:0} }
+    @keyframes lch-steady { 50%{transform:translateY(-4px)} }
+
+    /* Banner illustration (LcBanner) */
+    .n2 .lcb-road { stroke-dasharray: 1500; animation: lcb-road 8s ease-in-out infinite both; }
+    .n2 .lcb-walker { position: absolute; left: 0; top: 0; width: 44px; height: 56px; offset-anchor: 50% 100%; offset-rotate: 0deg; offset-path: path('M120 440 C 300 440, 330 260, 520 260 S 760 440, 900 440 S 1150 220, 1280 200'); animation: lcb-walk 8s ease-in-out infinite both; }
+    .n2 .lcb-stop { transform-box: fill-box; transform-origin: center; animation: lcb-stop 8s cubic-bezier(.3,1.5,.5,1) infinite both; }
+    .n2 .lcb-flag { transform-box: fill-box; transform-origin: left center; animation: lcb-wave 1.4s ease-in-out infinite; }
+    @keyframes lcb-road { 0%{stroke-dashoffset:1500} 60%,90%{stroke-dashoffset:0} 100%{stroke-dashoffset:1500} }
+    @keyframes lcb-walk { 0%{offset-distance:0%} 60%,90%{offset-distance:100%} 100%{offset-distance:100%;opacity:0} }
+    @keyframes lcb-stop { 0%,8%{transform:scale(0)} 14%,90%{transform:scale(1)} 100%{transform:scale(0)} }
+    @keyframes lcb-wave { 50%{transform:scaleX(.75) skewY(5deg)} }
+
+    /* Facilitators illustration (LcFacilitators) */
+    .n2 .lcf-lift { animation: lcf-lift 6s ease-in-out infinite both; }
+    .n2 .lcf-win { animation: lcf-win 6s steps(1,end) infinite both; }
+    .n2 .lcf-cloud { animation: lcf-drift 12s ease-in-out infinite alternate; }
+    @keyframes lcf-lift { 0%{transform:none;opacity:0} 12%{opacity:1;transform:none} 50%,86%{transform:translateX(-170px);opacity:1} 96%,100%{transform:translateX(-170px);opacity:0} }
+    @keyframes lcf-win { 0%,55%{fill-opacity:.15} 56%,100%{fill-opacity:1} }
+    @keyframes lcf-drift { to{transform:translateX(70px)} }
+
+    @media (prefers-reduced-motion: reduce) {
+      .n2 .lch-fall, .n2 .lch-shield, .n2 .lch-block, .n2 .lch-steady,
+      .n2 .lcb-road, .n2 .lcb-stop, .n2 .lcb-flag,
+      .n2 .lcf-lift, .n2 .lcf-win, .n2 .lcf-cloud {
+        animation: none !important;
+      }
+      .n2 .lcb-walker { offset-distance: 100%; }
+    }
   </style>
 </head>
 
@@ -107,8 +144,63 @@
         </div>
         <div class="e4">
           <div style="display:flex;flex-direction:column;gap:12px">
-            <div class="hz" style="border-radius:24px;overflow:hidden;aspect-ratio:4/3.6;position:relative">
-              <img class="cv" src="/assets/images/byoh/web/facilitator-01.jpg" alt="Learning and capability development workshop in progress" style="position:absolute;inset:0">
+            <div class="hz"
+              style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:840/750;container-type:inline-size">
+              <div
+                style="position:absolute;top:0;left:0;width:840px;height:750px;transform-origin:top left;transform:scale(calc(100cqw / 840));background:#152225;font-family:'Inter',sans-serif">
+                <svg aria-hidden="true" width="840" height="750" viewBox="0 0 840 750"
+                  style="position:absolute;inset:0">
+                  <defs>
+                    <pattern id="lch-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+                      <circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity="0.06"></circle>
+                    </pattern>
+                  </defs>
+                  <rect width="840" height="750" fill="url(#lch-dots)"></rect>
+                  <g fill="none" stroke="#8FA3A6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+                    <g class="lch-fall">
+                      <path d="M300 40 V 110 M284 94 L 300 110 L 316 94"></path>
+                    </g>
+                    <g class="lch-fall" style="animation-delay:-.6s">
+                      <path d="M420 20 V 90 M404 74 L 420 90 L 436 74"></path>
+                    </g>
+                    <g class="lch-fall" style="animation-delay:-1.2s">
+                      <path d="M540 40 V 110 M524 94 L 540 110 L 556 94"></path>
+                    </g>
+                    <g class="lch-fall" style="animation-delay:-1.8s">
+                      <path d="M360 60 V 120 M344 104 L 360 120 L 376 104"></path>
+                    </g>
+                    <g class="lch-fall" style="animation-delay:-.9s">
+                      <path d="M480 60 V 120 M464 104 L 480 120 L 496 104"></path>
+                    </g>
+                  </g>
+                  <path class="lch-shield" d="M250 290 C 300 220, 540 220, 590 290" fill="none" stroke="#EBC593"
+                    stroke-width="12" stroke-linecap="round"></path>
+                  <g class="lch-steady">
+                    <circle cx="420" cy="320" r="30" fill="#F6F3EE"></circle>
+                    <path d="M380 430 V 390 a40 40 0 0 1 80 0 V 430 z" fill="#F6F3EE"></path>
+                    <path d="M385 380 L 330 300 M455 380 L 510 300" stroke="#F6F3EE" stroke-width="14"
+                      stroke-linecap="round"></path>
+                  </g>
+                </svg>
+                <div
+                  style="position:absolute;left:0;right:0;top:430px;display:flex;flex-direction:column-reverse;align-items:center;gap:8px">
+                  <div class="lch-block"
+                    style="width:520px;padding:18px 0;text-align:center;border-radius:16px;background:#EBC593;color:#152225;font-size:17px;font-weight:600">
+                    Communication</div>
+                  <div class="lch-block"
+                    style="width:440px;padding:18px 0;text-align:center;border-radius:16px;background:#F6F3EE;color:#152225;font-size:17px;font-weight:600;animation-delay:.3s">
+                    Influence</div>
+                  <div class="lch-block"
+                    style="width:360px;padding:18px 0;text-align:center;border-radius:16px;background:#A9CBB7;color:#152225;font-size:17px;font-weight:600;animation-delay:.6s">
+                    Problem-solving</div>
+                  <div class="lch-block"
+                    style="width:280px;padding:18px 0;text-align:center;border-radius:16px;background:#22343A;color:#F6F3EE;font-size:17px;font-weight:600;animation-delay:.9s">
+                    Executive presence</div>
+                </div>
+                <span
+                  style="position:absolute;left:48px;top:48px;color:#8FA3A6;font-size:14px;font-weight:600;letter-spacing:.1em">REAL
+                  PRESSURE</span>
+              </div>
             </div>
             <div class="stat-bars" data-stat-bars style="display:flex;gap:12px;flex-wrap:wrap">
               <div class="card stat-bar" style="padding:16px 18px;display:flex;flex-direction:column;gap:4px;flex:1;min-width:140px"><span class="pp" style="font-size:30px;font-weight:500;letter-spacing:-.04em;line-height:1">9</span><span class="sm">programmes</span></div>
@@ -123,8 +215,50 @@
     <!-- Banner -->
     <section style="padding:0 0 32px">
       <div class="w">
-        <div class="hz" style="border-radius:24px;overflow:hidden;aspect-ratio:21/9;position:relative">
-          <img class="cv" src="/assets/images/byoh/web/facilitator-03.jpg" alt="Participants practising communication and problem-solving skills" style="position:absolute;inset:0">
+        <div class="hz"
+          style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:1400/600;container-type:inline-size">
+          <div
+            style="position:absolute;top:0;left:0;width:1400px;height:600px;transform-origin:top left;transform:scale(calc(100cqw / 1400));background:#EBC593;font-family:'Inter',sans-serif">
+            <svg aria-hidden="true" width="1400" height="600" viewBox="0 0 1400 600" style="position:absolute;inset:0">
+              <circle cx="1180" cy="90" r="220" fill="none" stroke="#152225" stroke-opacity="0.07" stroke-width="2">
+              </circle>
+              <path d="M120 440 C 300 440, 330 260, 520 260 S 760 440, 900 440 S 1150 220, 1280 200" fill="none"
+                stroke="#152225" stroke-opacity="0.12" stroke-width="28" stroke-linecap="round"></path>
+              <path class="lcb-road" d="M120 440 C 300 440, 330 260, 520 260 S 760 440, 900 440 S 1150 220, 1280 200"
+                fill="none" stroke="#152225" stroke-width="5" stroke-dasharray="1500" stroke-linecap="round"></path>
+              <circle class="lcb-stop" cx="230" cy="420" r="20" fill="#152225"></circle>
+              <circle class="lcb-stop" style="animation-delay:1.3s" cx="520" cy="260" r="20" fill="#152225"></circle>
+              <circle class="lcb-stop" style="animation-delay:2.6s" cx="900" cy="440" r="20" fill="#152225"></circle>
+              <circle class="lcb-stop" style="animation-delay:3.9s" cx="1280" cy="200" r="22" fill="#F6F3EE"
+                stroke="#152225" stroke-width="5"></circle>
+              <line x1="1280" y1="200" x2="1280" y2="110" stroke="#152225" stroke-width="5" stroke-linecap="round">
+              </line>
+              <path class="lcb-flag" d="M1282 112 L 1336 130 L 1282 148 z" fill="#152225"></path>
+            </svg>
+            <div style="position:absolute;left:150px;top:476px;text-align:center;width:160px">
+              <div style="font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;color:#9A6A2C">01</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Diagnose the gap</div>
+            </div>
+            <div style="position:absolute;left:440px;top:150px;text-align:center;width:160px">
+              <div style="font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;color:#9A6A2C">02</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Build through practice</div>
+            </div>
+            <div style="position:absolute;left:820px;top:482px;text-align:center;width:160px">
+              <div style="font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;color:#9A6A2C">03</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Apply on the job</div>
+            </div>
+            <div style="position:absolute;left:1150px;top:240px;text-align:center;width:160px">
+              <div style="font-family:'Poppins',sans-serif;font-size:14px;font-weight:600;color:#9A6A2C">04</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Track the change</div>
+            </div>
+            <div class="lcb-walker" aria-hidden="true"><svg width="44" height="56" viewBox="0 0 44 56">
+                <circle cx="22" cy="16" r="15" fill="#F6F3EE"></circle>
+                <path d="M0 56 a22 22 0 0 1 44 0 z" fill="#F6F3EE"></path>
+              </svg></div>
+            <span
+              style="position:absolute;left:60px;top:56px;padding:10px 16px;border-radius:999px;background:#152225;color:#F6F3EE;font-size:15px;font-weight:600">From
+              needs analysis to habit</span>
+          </div>
         </div>
       </div>
     </section>
@@ -170,8 +304,56 @@
     <!-- Who delivers it -->
     <section class="sec" style="padding-top:24px">
       <div class="w g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px">
-        <div class="hz rv" style="border-radius:24px;overflow:hidden;min-height:420px;position:relative">
-          <img class="cv" src="/assets/images/byoh/web/facilitator-04.jpg" alt="Acappella facilitator leading a capability-building session" style="position:absolute;inset:0">
+        <div class="hz rv"
+          style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:960/700;container-type:inline-size">
+          <div
+            style="position:absolute;top:0;left:0;width:960px;height:700px;transform-origin:top left;transform:scale(calc(100cqw / 960));background:#CFE3D7;font-family:'Inter',sans-serif">
+            <svg aria-hidden="true" width="960" height="700" viewBox="0 0 960 700" style="position:absolute;inset:0">
+              <g class="lcf-cloud">
+                <rect x="90" y="90" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.7"></rect>
+                <rect x="130" y="68" width="80" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.7"></rect>
+              </g>
+              <rect x="0" y="600" width="960" height="100" fill="#152225"></rect>
+              <rect x="90" y="360" width="160" height="240" rx="10" fill="#22343A"></rect>
+              <rect x="290" y="300" width="180" height="300" rx="10" fill="#152225"></rect>
+              <rect x="510" y="400" width="150" height="200" rx="10" fill="#22343A"></rect>
+              <g fill="#EBC593" fill-opacity="0.85">
+                <rect x="115" y="390" width="30" height="24" rx="4"></rect>
+                <rect x="195" y="390" width="30" height="24" rx="4"></rect>
+                <rect x="115" y="440" width="30" height="24" rx="4"></rect>
+                <rect x="195" y="440" width="30" height="24" rx="4"></rect>
+                <rect x="115" y="490" width="30" height="24" rx="4"></rect>
+                <rect x="320" y="330" width="34" height="26" rx="4"></rect>
+                <rect x="406" y="330" width="34" height="26" rx="4"></rect>
+                <rect x="320" y="390" width="34" height="26" rx="4"></rect>
+                <rect x="406" y="450" width="34" height="26" rx="4"></rect>
+                <rect x="540" y="430" width="30" height="24" rx="4"></rect>
+                <rect x="600" y="480" width="30" height="24" rx="4"></rect>
+              </g>
+              <g fill="#EBC593">
+                <rect class="lcf-win" x="195" y="490" width="30" height="24" rx="4"></rect>
+                <rect class="lcf-win" x="406" y="390" width="34" height="26" rx="4"></rect>
+                <rect class="lcf-win" x="320" y="450" width="34" height="26" rx="4"></rect>
+                <rect class="lcf-win" x="600" y="430" width="30" height="24" rx="4"></rect>
+              </g>
+              <rect x="760" y="140" width="16" height="460" fill="#152225"></rect>
+              <rect x="520" y="130" width="330" height="14" rx="4" fill="#152225"></rect>
+              <rect x="800" y="144" width="40" height="40" rx="6" fill="#152225"></rect>
+              <g class="lcf-lift">
+                <line x1="600" y1="144" x2="600" y2="254" stroke="#152225" stroke-width="3"></line>
+                <rect x="560" y="254" width="80" height="46" rx="10" fill="#EBC593"></rect>
+              </g>
+              <circle cx="840" cy="540" r="22" fill="#F6F3EE"></circle>
+              <path d="M812 600 a28 30 0 0 1 56 0 z" fill="#F6F3EE"></path>
+              <path d="M860 560 L 880 520" stroke="#F6F3EE" stroke-width="10" stroke-linecap="round"></path>
+            </svg>
+            <span
+              style="position:absolute;left:48px;top:640px;color:#A9CBB7;font-size:14px;font-weight:600;letter-spacing:.1em">INSIDE
+              REAL ORGANISATIONS</span>
+            <span
+              style="position:absolute;right:48px;top:48px;padding:10px 16px;border-radius:999px;background:#152225;color:#F6F3EE;font-size:15px;font-weight:600">Who
+              delivers it</span>
+          </div>
         </div>
         <div class="card rv" style="padding:44px;display:flex;flex-direction:column;gap:22px">
           <p class="lab">Who delivers it</p>

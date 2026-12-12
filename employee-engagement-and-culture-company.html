@@ -86,6 +86,49 @@
       .n2 .cta-h2 { font-size: 24px !important; }
       .n2 .cta-box { padding: 24px 18px !important; }
     }
+
+    /* Hero illustration (EcHero) */
+    .n2 .ech-heart { transform-box: fill-box; transform-origin: center; animation: ech-beat 1.8s ease-in-out infinite; }
+    .n2 .ech-orbit { transform-box: view-box; transform-origin: 420px 400px; animation: ech-spin 18s linear infinite; }
+    .n2 .ech-rise { animation: ech-rise 4s ease-out infinite both; }
+    .n2 .ech-win { animation: ech-win 3s ease-in-out infinite; }
+    .n2 .ech-float { animation: ech-float 4s ease-in-out infinite; }
+    @keyframes ech-beat { 0%,100%{transform:scale(1)} 15%{transform:scale(1.14)} 30%{transform:scale(1)} 45%{transform:scale(1.08)} }
+    @keyframes ech-spin { to{transform:rotate(360deg)} }
+    @keyframes ech-rise { 0%{transform:translateY(0);opacity:0} 20%{opacity:1} 100%{transform:translateY(-120px);opacity:0} }
+    @keyframes ech-win { 50%{fill-opacity:.35} }
+    @keyframes ech-float { 50%{transform:translateY(-8px)} }
+
+    /* Banner illustration (EcBanner) */
+    .n2 .ecb-wave { animation: ecb-flow 1.6s linear infinite; }
+    .n2 .ecb-ring { transform-box: fill-box; transform-origin: center; animation: ecb-ring 2.4s ease-out infinite; }
+    .n2 .ecb-bar { transform-box: fill-box; transform-origin: bottom; animation: ecb-grow 7s cubic-bezier(.2,.8,.2,1) infinite both; }
+    .n2 .ecb-trend { stroke-dasharray: 600; animation: ecb-draw 7s ease-in-out infinite both; }
+    .n2 .ecb-dot { transform-box: fill-box; transform-origin: center; animation: ecb-pop 7s cubic-bezier(.3,1.5,.5,1) infinite both; }
+    @keyframes ecb-flow { to{stroke-dashoffset:-120} }
+    @keyframes ecb-ring { 0%{transform:scale(.6);opacity:.8} 100%{transform:scale(1.6);opacity:0} }
+    @keyframes ecb-grow { 0%,10%{transform:scaleY(0)} 24%,90%{transform:scaleY(1)} 100%{transform:scaleY(0)} }
+    @keyframes ecb-draw { 0%,30%{stroke-dashoffset:600} 55%,90%{stroke-dashoffset:0} 100%{stroke-dashoffset:600} }
+    @keyframes ecb-pop { 0%,50%{transform:scale(0)} 58%,90%{transform:scale(1)} 100%{transform:scale(0)} }
+
+    /* Practitioners illustration (EcPractitioners) */
+    .n2 .ecp-star { transform-box: fill-box; transform-origin: center; animation: ecp-star 6s cubic-bezier(.3,1.5,.5,1) infinite both; }
+    .n2 .ecp-bubble { transform-box: fill-box; transform-origin: bottom left; animation: ecp-pop 6s ease-out infinite both; }
+    .n2 .ecp-nod { animation: ecp-nod 2.2s ease-in-out infinite; }
+    .n2 .ecp-pass { animation: ecp-pass 6s ease-in-out infinite both; }
+    .n2 .ecp-float { animation: ech-float 4s ease-in-out infinite; }
+    @keyframes ecp-star { 0%,10%{transform:scale(0) rotate(-40deg)} 20%,85%{transform:scale(1) rotate(0)} 95%,100%{transform:scale(0)} }
+    @keyframes ecp-pop { 0%,30%{transform:scale(0);opacity:0} 38%,85%{transform:scale(1);opacity:1} 95%,100%{transform:scale(0);opacity:0} }
+    @keyframes ecp-nod { 50%{transform:translateY(-5px)} }
+    @keyframes ecp-pass { 0%{transform:translateX(0);opacity:0} 10%{opacity:1} 45%,100%{transform:translateX(260px);opacity:1} }
+
+    @media (prefers-reduced-motion: reduce) {
+      .n2 .ech-heart, .n2 .ech-orbit, .n2 .ech-rise, .n2 .ech-win, .n2 .ech-float,
+      .n2 .ecb-wave, .n2 .ecb-ring, .n2 .ecb-bar, .n2 .ecb-trend, .n2 .ecb-dot,
+      .n2 .ecp-star, .n2 .ecp-bubble, .n2 .ecp-nod, .n2 .ecp-pass, .n2 .ecp-float {
+        animation: none !important;
+      }
+    }
   </style>
 </head>
 
@@ -107,8 +150,59 @@
         </div>
         <div class="e4">
           <div style="display:flex;flex-direction:column;gap:12px">
-            <div class="hz" style="border-radius:24px;overflow:hidden;aspect-ratio:4/3.6;position:relative">
-              <img class="cv" src="/assets/images/home-page/engaging-workshop-discussion-at-the-roundtable.png" alt="Employee engagement workshop discussion" style="position:absolute;inset:0">
+            <div class="hz"
+              style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:840/750;container-type:inline-size">
+              <div
+                style="position:absolute;top:0;left:0;width:840px;height:750px;transform-origin:top left;transform:scale(calc(100cqw / 840));background:#152225;font-family:'Inter',sans-serif">
+                <svg aria-hidden="true" width="840" height="750" viewBox="0 0 840 750"
+                  style="position:absolute;inset:0">
+                  <circle cx="420" cy="400" r="220" fill="none" stroke="#FFFFFF" stroke-opacity="0.1"
+                    stroke-width="2" stroke-dasharray="4 10"></circle>
+                  <path d="M300 560 V 390 L 420 290 L 540 390 V 560 z" fill="#F6F3EE"></path>
+                  <rect x="395" y="480" width="50" height="80" rx="8" fill="#152225"></rect>
+                  <rect class="ech-win" x="325" y="420" width="44" height="40" rx="6" fill="#EBC593"></rect>
+                  <rect class="ech-win" style="animation-delay:-1.5s" x="471" y="420" width="44" height="40" rx="6"
+                    fill="#EBC593"></rect>
+                  <path class="ech-heart"
+                    d="M420 400 C 398 384, 392 368, 400 358 C 408 348, 418 352, 420 362 C 422 352, 432 348, 440 358 C 448 368, 442 384, 420 400 z"
+                    fill="#D49A4C"></path>
+                  <path class="ech-rise"
+                    d="M372 300 c -6 -6 -6 -12 0 -14 c 4 -1 6 2 6 4 c 0 -2 2 -5 6 -4 c 6 2 6 8 0 14 l -6 5 z"
+                    fill="#EBC593"></path>
+                  <path class="ech-rise" style="animation-delay:-1.4s"
+                    d="M462 290 c -6 -6 -6 -12 0 -14 c 4 -1 6 2 6 4 c 0 -2 2 -5 6 -4 c 6 2 6 8 0 14 l -6 5 z"
+                    fill="#A9CBB7"></path>
+                  <path class="ech-rise" style="animation-delay:-2.8s"
+                    d="M418 270 c -6 -6 -6 -12 0 -14 c 4 -1 6 2 6 4 c 0 -2 2 -5 6 -4 c 6 2 6 8 0 14 l -6 5 z"
+                    fill="#F6F3EE"></path>
+                  <g class="ech-orbit">
+                    <circle cx="420" cy="180" r="20" fill="#EBC593"></circle>
+                    <g transform="rotate(72 420 400)">
+                      <circle cx="420" cy="180" r="20" fill="#A9CBB7"></circle>
+                    </g>
+                    <g transform="rotate(144 420 400)">
+                      <circle cx="420" cy="180" r="20" fill="#F6F3EE"></circle>
+                    </g>
+                    <g transform="rotate(216 420 400)">
+                      <circle cx="420" cy="180" r="20" fill="#EBC593"></circle>
+                    </g>
+                    <g transform="rotate(288 420 400)">
+                      <circle cx="420" cy="180" r="20" fill="#A9CBB7"></circle>
+                    </g>
+                  </g>
+                  <line x1="80" y1="600" x2="760" y2="600" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="2">
+                  </line>
+                </svg>
+                <span class="ech-float"
+                  style="position:absolute;left:60px;top:680px;padding:10px 16px;border-radius:999px;background:#EBC593;color:#152225;font-size:15px;font-weight:500">Surveys</span>
+                <span class="ech-float"
+                  style="position:absolute;left:330px;top:690px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,0.1);color:#F6F3EE;font-size:15px;font-weight:500;animation-delay:-1.3s">Recognition</span>
+                <span class="ech-float"
+                  style="position:absolute;right:60px;top:680px;padding:10px 16px;border-radius:999px;background:#A9CBB7;color:#152225;font-size:15px;font-weight:500;animation-delay:-2.6s">Inclusion</span>
+                <span
+                  style="position:absolute;left:48px;top:48px;color:#8FA3A6;font-size:14px;font-weight:600;letter-spacing:.1em">BUILT
+                  ON REAL DATA</span>
+              </div>
             </div>
             <div class="stat-bars" data-stat-bars style="display:flex;gap:12px;flex-wrap:wrap">
               <div class="card stat-bar" style="padding:16px 18px;display:flex;flex-direction:column;gap:4px;flex:1;min-width:140px"><span class="pp" style="font-size:30px;font-weight:500;letter-spacing:-.04em;line-height:1">9</span><span class="sm">programmes</span></div>
@@ -123,8 +217,59 @@
     <!-- Banner -->
     <section style="padding:0 0 32px">
       <div class="w">
-        <div class="hz" style="border-radius:24px;overflow:hidden;aspect-ratio:21/9;position:relative">
-          <img class="cv" src="/assets/images/byoh/web/facilitator-02.jpg" alt="Teams engaged in a culture and recognition workshop" style="position:absolute;inset:0">
+        <div class="hz"
+          style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:1400/600;container-type:inline-size">
+          <div
+            style="position:absolute;top:0;left:0;width:1400px;height:600px;transform-origin:top left;transform:scale(calc(100cqw / 1400));background:#EBC593;font-family:'Inter',sans-serif">
+            <svg aria-hidden="true" width="1400" height="600" viewBox="0 0 1400 600" style="position:absolute;inset:0">
+              <circle class="ecb-ring" cx="170" cy="300" r="70" fill="none" stroke="#152225" stroke-width="3">
+              </circle>
+              <circle class="ecb-ring" style="animation-delay:-1.2s" cx="170" cy="300" r="70" fill="none"
+                stroke="#152225" stroke-width="3"></circle>
+              <circle cx="170" cy="300" r="56" fill="#152225"></circle>
+              <path d="M156 276 a18 18 0 0 1 32 10 c 0 12 -14 14 -14 26 a8 8 0 0 1 -14 2" fill="none" stroke="#EBC593"
+                stroke-width="5" stroke-linecap="round"></path>
+              <path class="ecb-wave" d="M250 300 q 15 -60 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0"
+                fill="none" stroke="#152225" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 10"></path>
+              <rect x="540" y="200" width="200" height="200" rx="24" fill="#F6F3EE"></rect>
+              <path d="M575 255 h 130 M575 290 h 100 M575 325 h 120 M575 360 h 80" stroke="#152225"
+                stroke-opacity="0.6" stroke-width="10" stroke-linecap="round"></path>
+              <g fill="#152225">
+                <rect class="ecb-bar" x="810" y="340" width="44" height="60" rx="8" fill-opacity="0.4"></rect>
+                <rect class="ecb-bar" style="animation-delay:.15s" x="870" y="310" width="44" height="90" rx="8"
+                  fill-opacity="0.55"></rect>
+                <rect class="ecb-bar" style="animation-delay:.3s" x="930" y="270" width="44" height="130" rx="8"
+                  fill-opacity="0.7"></rect>
+                <rect class="ecb-bar" style="animation-delay:.45s" x="990" y="230" width="44" height="170" rx="8"
+                  fill-opacity="0.85"></rect>
+              </g>
+              <path class="ecb-trend" d="M1080 380 C 1140 360, 1160 300, 1210 290 S 1290 230, 1320 190" fill="none"
+                stroke="#152225" stroke-width="5" stroke-linecap="round"></path>
+              <circle class="ecb-dot" cx="1320" cy="190" r="12" fill="#F6F3EE" stroke="#152225" stroke-width="4">
+              </circle>
+              <line x1="80" y1="430" x2="1340" y2="430" stroke="#152225" stroke-opacity="0.15" stroke-width="2">
+              </line>
+            </svg>
+            <div style="position:absolute;left:110px;top:460px;width:120px;text-align:center">
+              <div style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#9A6A2C">01</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Listen</div>
+            </div>
+            <div style="position:absolute;left:580px;top:460px;width:120px;text-align:center">
+              <div style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#9A6A2C">02</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Design</div>
+            </div>
+            <div style="position:absolute;left:860px;top:460px;width:120px;text-align:center">
+              <div style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#9A6A2C">03</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Activate</div>
+            </div>
+            <div style="position:absolute;left:1140px;top:460px;width:120px;text-align:center">
+              <div style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#9A6A2C">04</div>
+              <div style="font-size:18px;font-weight:600;color:#152225">Measure</div>
+            </div>
+            <span
+              style="position:absolute;left:60px;top:56px;padding:10px 16px;border-radius:999px;background:#152225;color:#F6F3EE;font-size:15px;font-weight:600">From
+              listening to lasting change</span>
+          </div>
         </div>
       </div>
     </section>
@@ -170,8 +315,58 @@
     <!-- Who delivers it -->
     <section class="sec" style="padding-top:24px">
       <div class="w g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px">
-        <div class="hz rv" style="border-radius:24px;overflow:hidden;min-height:420px;position:relative">
-          <img class="cv" src="/assets/images/byoh/web/facilitator-03.jpg" alt="Acappella facilitator leading an engagement and culture session" style="position:absolute;inset:0">
+        <div class="hz rv"
+          style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:960/700;container-type:inline-size">
+          <div
+            style="position:absolute;top:0;left:0;width:960px;height:700px;transform-origin:top left;transform:scale(calc(100cqw / 960));background:#CFE3D7;font-family:'Inter',sans-serif">
+            <svg aria-hidden="true" width="960" height="700" viewBox="0 0 960 700" style="position:absolute;inset:0">
+              <rect x="0" y="560" width="960" height="140" fill="#152225"></rect>
+              <rect x="80" y="500" width="800" height="22" rx="11" fill="#F6F3EE"></rect>
+              <g class="ecp-nod">
+                <circle cx="200" cy="380" r="36" fill="#152225"></circle>
+                <path d="M140 500 a60 70 0 0 1 120 0 z" fill="#152225"></path>
+              </g>
+              <g class="ecp-nod" style="animation-delay:-.7s">
+                <circle cx="480" cy="370" r="36" fill="#D49A4C"></circle>
+                <path d="M420 500 a60 80 0 0 1 120 0 z" fill="#D49A4C"></path>
+              </g>
+              <g class="ecp-nod" style="animation-delay:-1.4s">
+                <circle cx="760" cy="380" r="36" fill="#F6F3EE"></circle>
+                <path d="M700 500 a60 70 0 0 1 120 0 z" fill="#F6F3EE"></path>
+              </g>
+              <g class="ecp-pass">
+                <path class="ecp-star"
+                  d="M240 225 l 12 26 l 28 3 l -21 19 l 6 28 l -25 -14 l -25 14 l 6 -28 l -21 -19 l 28 -3 z"
+                  fill="#EBC593" stroke="#152225" stroke-width="3"></path>
+              </g>
+              <path class="ecp-star" style="animation-delay:2.6s"
+                d="M760 250 l 10 22 l 24 3 l -18 16 l 5 24 l -21 -12 l -21 12 l 5 -24 l -18 -16 l 24 -3 z"
+                fill="#EBC593"></path>
+              <g class="ecp-bubble">
+                <rect x="70" y="230" width="130" height="64" rx="20" fill="#FFFFFF"></rect>
+                <path d="M100 294 l -6 22 l 26 -22 z" fill="#FFFFFF"></path>
+                <path d="M100 254 h 70 M100 272 h 46" stroke="#152225" stroke-opacity="0.5" stroke-width="6"
+                  stroke-linecap="round"></path>
+              </g>
+              <g class="ecp-bubble" style="animation-delay:1.2s">
+                <rect x="810" y="250" width="110" height="60" rx="20" fill="#152225"></rect>
+                <path d="M840 280 l 8 8 l 16 -18" fill="none" stroke="#EBC593" stroke-width="5"
+                  stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M876 280 h 26" stroke="#F6F3EE" stroke-width="5" stroke-linecap="round"></path>
+              </g>
+            </svg>
+            <span class="ecp-float"
+              style="position:absolute;left:60px;top:600px;padding:10px 16px;border-radius:999px;background:#EBC593;color:#152225;font-size:15px;font-weight:500">Engagement
+              surveys</span>
+            <span class="ecp-float"
+              style="position:absolute;left:380px;top:616px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,0.1);color:#F6F3EE;font-size:15px;font-weight:500;animation-delay:-1.3s">Recognition</span>
+            <span class="ecp-float"
+              style="position:absolute;right:60px;top:600px;padding:10px 16px;border-radius:999px;background:#A9CBB7;color:#152225;font-size:15px;font-weight:500;animation-delay:-2.6s">Employee
+              Resource Groups</span>
+            <span
+              style="position:absolute;left:48px;top:48px;padding:10px 16px;border-radius:999px;border:1px solid rgba(21,34,37,0.3);color:#152225;font-size:15px;font-weight:600">Inside
+              real organisations</span>
+          </div>
         </div>
         <div class="card rv" style="padding:44px;display:flex;flex-direction:column;gap:22px">
           <p class="lab">Who delivers it</p>

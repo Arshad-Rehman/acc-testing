@@ -86,6 +86,42 @@
       .n2 .cta-h2 { font-size: 24px !important; }
       .n2 .cta-box { padding: 24px 18px !important; }
     }
+
+    /* Hero illustration (HrHero) */
+    .n2 .hrh-rocket { animation: hrh-hover 2.6s ease-in-out infinite; }
+    .n2 .hrh-flame { transform-box: fill-box; transform-origin: top center; animation: hrh-flame .35s ease-in-out infinite alternate; }
+    .n2 .hrh-smoke { transform-box: fill-box; transform-origin: center; animation: hrh-smoke 2.4s ease-out infinite; }
+    .n2 .hrh-star { animation: hrh-twinkle 3s ease-in-out infinite; }
+    .n2 .hrh-pad { animation: hrh-snap 8s cubic-bezier(.3,1.4,.5,1) infinite both; }
+    @keyframes hrh-hover { 50%{transform:translateY(-14px)} }
+    @keyframes hrh-flame { from{transform:scaleY(.8)} to{transform:scaleY(1.15)} }
+    @keyframes hrh-smoke { 0%{transform:scale(.4);opacity:.7} 100%{transform:scale(1.6) translateY(10px);opacity:0} }
+    @keyframes hrh-twinkle { 50%{opacity:.2} }
+    @keyframes hrh-snap { 0%{transform:translateY(60px);opacity:0} 10%,88%{transform:none;opacity:1} 96%,100%{opacity:0} }
+
+    /* Banner illustration (HrBanner) */
+    .n2 .hrb-step { transform-box: fill-box; transform-origin: bottom; animation: hrb-grow 10s cubic-bezier(.2,.8,.2,1) infinite both; }
+    .n2 .hrb-climber { animation: hrb-climb 10s ease-in-out infinite both; }
+    .n2 .hrb-flag { transform-box: fill-box; transform-origin: left center; animation: hrb-wave 1.4s ease-in-out infinite; }
+    @keyframes hrb-grow { 0%,2%{transform:scaleY(0)} 10%,92%{transform:scaleY(1)} 100%{transform:scaleY(0)} }
+    @keyframes hrb-climb { 0%,14%{transform:translate(0,0)} 22%,26%{transform:translate(230px,-60px)} 34%,38%{transform:translate(460px,-120px)} 46%,50%{transform:translate(690px,-180px)} 58%,88%{transform:translate(920px,-240px)} 96%,100%{transform:translate(920px,-240px);opacity:0} }
+    @keyframes hrb-wave { 50%{transform:scaleX(.75) skewY(5deg)} }
+
+    /* Practitioners illustration (HrPractitioners) */
+    .n2 .hrp-brick { animation: hrp-lay 9s cubic-bezier(.3,1.4,.5,1) infinite both; }
+    .n2 .hrp-arm { transform-box: view-box; transform-origin: 760px 470px; animation: hrp-trowel 1.2s ease-in-out infinite; }
+    .n2 .hrp-float { animation: hrh-hover-alt 4s ease-in-out infinite; }
+    @keyframes hrp-lay { 0%{transform:translateY(-40px);opacity:0} 6%,90%{transform:none;opacity:1} 97%,100%{opacity:0} }
+    @keyframes hrp-trowel { 50%{transform:rotate(-14deg)} }
+    @keyframes hrh-hover-alt { 50%{transform:translateY(-8px)} }
+
+    @media (prefers-reduced-motion: reduce) {
+      .n2 .hrh-rocket, .n2 .hrh-flame, .n2 .hrh-smoke, .n2 .hrh-star, .n2 .hrh-pad,
+      .n2 .hrb-step, .n2 .hrb-climber, .n2 .hrb-flag,
+      .n2 .hrp-brick, .n2 .hrp-arm, .n2 .hrp-float {
+        animation: none !important;
+      }
+    }
   </style>
 </head>
 
@@ -107,8 +143,52 @@
         </div>
         <div class="e4">
           <div style="display:flex;flex-direction:column;gap:12px">
-            <div class="hz" style="border-radius:24px;overflow:hidden;aspect-ratio:4/3.6;position:relative">
-              <img class="cv" src="/assets/images/home-page/leading-hr-consulting-firm-in-india.webp" alt="HR advisory session for a startup team" style="position:absolute;inset:0">
+            <div class="hz"
+              style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:840/750;container-type:inline-size">
+              <div
+                style="position:absolute;top:0;left:0;width:840px;height:750px;transform-origin:top left;transform:scale(calc(100cqw / 840));background:#152225;font-family:'Inter',sans-serif">
+                <svg aria-hidden="true" width="840" height="750" viewBox="0 0 840 750"
+                  style="position:absolute;inset:0">
+                  <g fill="#F6F3EE">
+                    <circle class="hrh-star" cx="120" cy="120" r="3"></circle>
+                    <circle class="hrh-star" style="animation-delay:-1s" cx="700" cy="90" r="3"></circle>
+                    <circle class="hrh-star" style="animation-delay:-2s" cx="620" cy="220" r="2.5"></circle>
+                    <circle class="hrh-star" style="animation-delay:-.5s" cx="200" cy="260" r="2.5"></circle>
+                    <circle class="hrh-star" style="animation-delay:-1.6s" cx="760" cy="330" r="2"></circle>
+                  </g>
+                  <circle cx="680" cy="150" r="44" fill="#EBC593" fill-opacity="0.9"></circle>
+                  <circle class="hrh-smoke" cx="380" cy="520" r="40" fill="#FFFFFF" fill-opacity="0.18"></circle>
+                  <circle class="hrh-smoke" style="animation-delay:-1.2s" cx="460" cy="520" r="40" fill="#FFFFFF"
+                    fill-opacity="0.18"></circle>
+                  <g class="hrh-rocket">
+                    <path class="hrh-flame" d="M400 470 Q 420 540 440 470 z" fill="#EBC593"></path>
+                    <path d="M420 120 C 470 170, 480 260, 470 400 H 370 C 360 260, 370 170, 420 120 z" fill="#F6F3EE">
+                    </path>
+                    <path d="M370 340 L 330 420 L 372 400 z M470 340 L 510 420 L 468 400 z" fill="#D49A4C"></path>
+                    <rect x="378" y="400" width="84" height="70" rx="8" fill="#A9CBB7"></rect>
+                    <circle cx="420" cy="250" r="30" fill="#152225"></circle>
+                    <circle cx="420" cy="250" r="18" fill="#A9CBB7"></circle>
+                  </g>
+                </svg>
+                <div
+                  style="position:absolute;left:140px;right:140px;top:560px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+                  <div class="hrh-pad"
+                    style="padding:14px 0;text-align:center;border-radius:14px;background:#EBC593;color:#152225;font-size:16px;font-weight:600">
+                    Org structure</div>
+                  <div class="hrh-pad"
+                    style="padding:14px 0;text-align:center;border-radius:14px;background:#F6F3EE;color:#152225;font-size:16px;font-weight:600;animation-delay:.2s">
+                    HR policy</div>
+                  <div class="hrh-pad"
+                    style="padding:14px 0;text-align:center;border-radius:14px;background:#A9CBB7;color:#152225;font-size:16px;font-weight:600;animation-delay:.4s">
+                    Hiring</div>
+                  <div class="hrh-pad"
+                    style="padding:14px 0;text-align:center;border-radius:14px;background:#22343A;color:#F6F3EE;font-size:16px;font-weight:600;animation-delay:.6s">
+                    HR capability</div>
+                </div>
+                <span
+                  style="position:absolute;left:48px;top:48px;color:#8FA3A6;font-size:14px;font-weight:600;letter-spacing:.1em">GROWTH,
+                  ON A SOLID BASE</span>
+              </div>
             </div>
             <div class="stat-bars" data-stat-bars style="display:flex;gap:12px;flex-wrap:wrap">
               <div class="card stat-bar" style="padding:16px 18px;display:flex;flex-direction:column;gap:4px;flex:1;min-width:140px"><span class="pp" style="font-size:30px;font-weight:500;letter-spacing:-.04em;line-height:1">9</span><span class="sm">services</span></div>
@@ -123,8 +203,52 @@
     <!-- Banner -->
     <section style="padding:0 0 32px">
       <div class="w">
-        <div class="hz" style="border-radius:24px;overflow:hidden;aspect-ratio:21/9;position:relative">
-          <img class="cv" src="/assets/images/home-page/visionary-founders.webp" alt="Founders and HR leaders planning an org structure" style="position:absolute;inset:0">
+        <div class="hz"
+          style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:1400/600;container-type:inline-size">
+          <div
+            style="position:absolute;top:0;left:0;width:1400px;height:600px;transform-origin:top left;transform:scale(calc(100cqw / 1400));background:#EBC593;font-family:'Inter',sans-serif">
+            <svg aria-hidden="true" width="1400" height="600" viewBox="0 0 1400 600" style="position:absolute;inset:0">
+              <circle cx="1200" cy="80" r="240" fill="none" stroke="#152225" stroke-opacity="0.07" stroke-width="2">
+              </circle>
+              <rect class="hrb-step" x="150" y="470" width="220" height="80" rx="12" fill="#152225"
+                fill-opacity="0.35"></rect>
+              <rect class="hrb-step" style="animation-delay:.15s" x="380" y="410" width="220" height="140" rx="12"
+                fill="#152225" fill-opacity="0.5"></rect>
+              <rect class="hrb-step" style="animation-delay:.3s" x="610" y="350" width="220" height="200" rx="12"
+                fill="#152225" fill-opacity="0.65"></rect>
+              <rect class="hrb-step" style="animation-delay:.45s" x="840" y="290" width="220" height="260" rx="12"
+                fill="#152225" fill-opacity="0.82"></rect>
+              <rect class="hrb-step" style="animation-delay:.6s" x="1070" y="230" width="220" height="320" rx="12"
+                fill="#152225"></rect>
+              <line x1="1250" y1="230" x2="1250" y2="120" stroke="#152225" stroke-width="5" stroke-linecap="round">
+              </line>
+              <path class="hrb-flag" d="M1252 122 L 1306 140 L 1252 158 z" fill="#F6F3EE"></path>
+              <g class="hrb-climber">
+                <circle cx="260" cy="420" r="18" fill="#F6F3EE"></circle>
+                <path d="M234 470 a26 26 0 0 1 52 0 z" fill="#F6F3EE"></path>
+              </g>
+            </svg>
+            <div style="position:absolute;left:150px;top:500px;width:220px;text-align:center;color:#F6F3EE"><span
+                style="font-family:'Poppins',sans-serif;font-size:13px;color:#152225;font-weight:600">01</span> <span
+                style="font-size:18px;font-weight:600;color:#152225">Assess</span></div>
+            <div style="position:absolute;left:380px;top:500px;width:220px;text-align:center"><span
+                style="font-family:'Poppins',sans-serif;font-size:13px;color:#EBC593;font-weight:600">02</span> <span
+                style="font-size:18px;font-weight:600;color:#F6F3EE">Architect</span></div>
+            <div style="position:absolute;left:610px;top:500px;width:220px;text-align:center"><span
+                style="font-family:'Poppins',sans-serif;font-size:13px;color:#EBC593;font-weight:600">03</span> <span
+                style="font-size:18px;font-weight:600;color:#F6F3EE">Align</span></div>
+            <div style="position:absolute;left:840px;top:500px;width:220px;text-align:center"><span
+                style="font-family:'Poppins',sans-serif;font-size:13px;color:#EBC593;font-weight:600">04</span> <span
+                style="font-size:18px;font-weight:600;color:#F6F3EE">Activate</span></div>
+            <div style="position:absolute;left:1070px;top:500px;width:220px;text-align:center"><span
+                style="font-family:'Poppins',sans-serif;font-size:13px;color:#EBC593;font-weight:600">05</span> <span
+                style="font-size:18px;font-weight:600;color:#F6F3EE">Advance</span></div>
+            <span
+              style="position:absolute;left:60px;top:56px;padding:10px 16px;border-radius:999px;background:#152225;color:#F6F3EE;font-size:15px;font-weight:600">The
+              Acappella 5A Model</span>
+            <span style="position:absolute;left:60px;top:112px;color:#3A3426;font-size:15px;font-weight:500">From no
+              HR function to a working one</span>
+          </div>
         </div>
       </div>
     </section>
@@ -171,8 +295,56 @@
     <!-- Who delivers it -->
     <section class="sec" style="padding-top:24px">
       <div class="w g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px">
-        <div class="hz rv" style="border-radius:24px;overflow:hidden;min-height:420px;position:relative">
-          <img class="cv" src="/assets/images/about/prashasti-upadhyay.png" alt="Acappella HR advisory consultant" style="position:absolute;inset:0">
+        <div class="hz rv"
+          style="border-radius:24px;overflow:hidden;position:relative;aspect-ratio:960/700;container-type:inline-size">
+          <div
+            style="position:absolute;top:0;left:0;width:960px;height:700px;transform-origin:top left;transform:scale(calc(100cqw / 960));background:#CFE3D7;font-family:'Inter',sans-serif">
+            <svg aria-hidden="true" width="960" height="700" viewBox="0 0 960 700" style="position:absolute;inset:0">
+              <rect x="0" y="600" width="960" height="100" fill="#152225"></rect>
+              <text x="80" y="590" font-family="'Poppins',sans-serif" font-size="150" font-weight="600" fill="#152225"
+                fill-opacity="0.08">0</text>
+              <g class="hrp-arm">
+                <path d="M760 470 L 690 430" stroke="#152225" stroke-width="16" stroke-linecap="round"></path>
+                <path d="M690 430 l -40 -6 l 12 22 z" fill="#8FA3A6"></path>
+              </g>
+              <circle cx="790" cy="410" r="26" fill="#152225"></circle>
+              <path d="M750 600 V 490 a40 40 0 0 1 80 0 V 600 z" fill="#152225"></path>
+              <path d="M764 392 a28 20 0 0 1 52 0" fill="#EBC593"></path>
+            </svg>
+            <div
+              style="position:absolute;left:160px;bottom:100px;width:480px;display:flex;flex-direction:column-reverse;gap:8px">
+              <div style="display:flex;gap:8px">
+                <span class="hrp-brick"
+                  style="flex:1;padding:20px 0;text-align:center;border-radius:10px;background:#152225;color:#F6F3EE;font-size:15px;font-weight:600">Talent
+                  Acquisition</span>
+                <span class="hrp-brick"
+                  style="flex:1;padding:20px 0;text-align:center;border-radius:10px;background:#D49A4C;color:#152225;font-size:15px;font-weight:600;animation-delay:.3s">HR
+                  Policy</span>
+              </div>
+              <div style="display:flex;gap:8px;padding:0 60px">
+                <span class="hrp-brick"
+                  style="flex:1;padding:20px 0;text-align:center;border-radius:10px;background:#F6F3EE;color:#152225;font-size:15px;font-weight:600;animation-delay:.6s">HR
+                  Operations</span>
+                <span class="hrp-brick"
+                  style="flex:1;padding:20px 0;text-align:center;border-radius:10px;background:#A9CBB7;color:#152225;font-size:15px;font-weight:600;border:2px solid #152225;animation-delay:.9s">Org
+                  Development</span>
+              </div>
+              <div style="display:flex;gap:8px;padding:0 140px">
+                <span class="hrp-brick"
+                  style="flex:1;padding:20px 0;text-align:center;border-radius:10px;background:#EBC593;color:#152225;font-size:15px;font-weight:600;animation-delay:1.2s">HR
+                  function</span>
+              </div>
+            </div>
+            <div class="hrp-float"
+              style="position:absolute;left:640px;top:70px;width:190px;height:190px;border-radius:50%;background:#152225;color:#EBC593;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+              <span
+                style="font-family:'Poppins',sans-serif;font-size:42px;line-height:1;font-weight:600;letter-spacing:-.04em">15&ndash;20+</span>
+              <span style="margin-top:8px;font-size:14px;font-weight:500;color:#F6F3EE">years in HR</span>
+            </div>
+            <span
+              style="position:absolute;left:48px;top:48px;padding:10px 16px;border-radius:999px;border:1px solid rgba(21,34,37,0.3);color:#152225;font-size:15px;font-weight:600">Built
+              from zero</span>
+          </div>
         </div>
         <div class="card rv" style="padding:44px;display:flex;flex-direction:column;gap:22px">
           <p class="lab">Who delivers it</p>
