@@ -1,13 +1,18 @@
-/* Live video feed for resources.html, powered by the YouTube Data API v3.
-   Fill in YOUTUBE_API_KEY below with a key restricted (HTTP referrers +
-   YouTube Data API v3 only) to this site's domain in Google Cloud Console.
-   Until a real key is set, this script does nothing and the page shows the
-   real, hand-picked videos already in the HTML as a static fallback. */
+/* Live video feed for podcast.html, powered by the YouTube Data API v3.
+   Merges uploads from the @acappellaconsultants and @sonalidutta_leads
+   channels into one feed, newest first. YOUTUBE_API_KEY below should be
+   restricted (HTTP referrers + YouTube Data API v3 only) to this site's
+   domain in Google Cloud Console. Until a real key is set, this script does
+   nothing and the page shows the hand-picked videos already in the HTML as
+   a static fallback. */
 (function () {
   var YOUTUBE_API_KEY = 'AIzaSyDysnoykPJGJQrDbHxKi07mX-uoXfhaW4A';
-  var UPLOADS_PLAYLIST_ID = 'UUXMXO4udVaggqcdomnhvFbg'; // @acappellaconsultants uploads
-  var MAX_RESULTS = 13; // 1 featured + 12 grid
-  var CACHE_KEY = 'ac_yt_feed_v1';
+  var UPLOADS_PLAYLIST_IDS = [
+    'UUXMXO4udVaggqcdomnhvFbg', // @acappellaconsultants uploads
+    'UUWsuhiOZVzDbMWg35udPYWA'  // @sonalidutta_leads uploads
+  ];
+  var MAX_RESULTS_PER_PLAYLIST = 50; // YouTube API max per request; both channels are well under this
+  var CACHE_KEY = 'ac_yt_feed_v2';
   var CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 hours
 
   if (!YOUTUBE_API_KEY) return;
@@ -122,23 +127,44 @@
   var cached = fromCache();
   if (cached) { render(cached); return; }
 
-  var url = 'https://www.googleapis.com/youtube/v3/playlistItems' +
-    '?part=snippet&maxResults=' + MAX_RESULTS +
-    '&playlistId=' + UPLOADS_PLAYLIST_ID +
-    '&key=' + YOUTUBE_API_KEY;
+  function fetchPlaylist(playlistId) {
+    var url = 'https://www.googleapis.com/youtube/v3/playlistItems' +
+      '?part=snippet&maxResults=' + MAX_RESULTS_PER_PLAYLIST +
+      '&playlistId=' + playlistId +
+      '&key=' + YOUTUBE_API_KEY;
+    return fetch(url)
+      .then(function (res) { return res.ok ? res.json() : Promise.reject(res.status); })
+      .then(function (data) {
+        return (data.items || [])
+          .filter(function (it) { return it.snippet && it.snippet.resourceId && it.snippet.resourceId.videoId; })
+          .map(function (it) {
+            var sn = it.snippet;
+            var thumbs = sn.thumbnails || {};
+            var thumb = (thumbs.high || thumbs.medium || thumbs.default || {}).url || '';
+            return {
+              videoId: sn.resourceId.videoId,
+              title: sn.title,
+              description: sn.description,
+              thumb: thumb,
+              publishedAt: sn.publishedAt || ''
+            };
+          });
+      })
+      .catch(function () { return []; }); // one channel failing shouldn't block the other
+  }
 
-  fetch(url)
-    .then(function (res) { return res.ok ? res.json() : Promise.reject(res.status); })
-    .then(function (data) {
-      var items = (data.items || [])
-        .filter(function (it) { return it.snippet && it.snippet.resourceId && it.snippet.resourceId.videoId; })
-        .map(function (it) {
-          var sn = it.snippet;
-          var thumbs = sn.thumbnails || {};
-          var thumb = (thumbs.high || thumbs.medium || thumbs.default || {}).url || '';
-          return { videoId: sn.resourceId.videoId, title: sn.title, description: sn.description, thumb: thumb };
+  Promise.all(UPLOADS_PLAYLIST_IDS.map(fetchPlaylist))
+    .then(function (lists) {
+      var seen = {};
+      var items = [];
+      lists.forEach(function (list) {
+        list.forEach(function (item) {
+          if (seen[item.videoId]) return;
+          seen[item.videoId] = true;
+          items.push(item);
         });
+      });
+      items.sort(function (a, b) { return (b.publishedAt || '').localeCompare(a.publishedAt || ''); });
       if (items.length) { toCache(items); render(items); }
-    })
-    .catch(function () { /* leave the static fallback already in the page untouched */ });
+    });
 })();

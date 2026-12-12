@@ -10,7 +10,7 @@ var AC_HEADER_HTML = `<div class="ac-pill-wrap" data-pn>
           <path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5"></path>
         </svg></button>
       <a class="ac-pill-link" href="/our-work.html">Our Work</a>
-      <a class="ac-pill-link" href="/resources.html">Podcast</a>
+      <a class="ac-pill-link" href="/podcast.html">Podcast</a>
       <a class="ac-pill-link" href="/about-us.html">About</a>
       <a class="ac-pill-link" href="/#faq">FAQ</a>
     </nav>
@@ -120,7 +120,7 @@ var AC_HEADER_HTML = `<div class="ac-pill-wrap" data-pn>
         <a href="/employee-engagement-and-culture-company.html">Employee Engagement &amp; Team Experiences</a>
       </div>
       <a href="/our-work.html">Our Work</a>
-      <a href="/resources.html">Podcast</a>
+      <a href="/podcast.html">Podcast</a>
       <a href="/about-us.html">About</a>
       <a href="/#faq">FAQ</a>
       <a href="/contact-us.html" class="ac-pill-cta-solid">Request a proposal</a>
